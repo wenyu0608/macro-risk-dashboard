@@ -10,7 +10,7 @@
     },
     "vix": {
       "level": "warning",
-      "message": "VIX elevated: 21.7"
+      "message": "VIX elevated: 22.1"
     },
     "absorption_ratio": {
       "level": "danger",
@@ -21,7 +21,7 @@
       "message": "Normal: 11.3"
     }
   },
-  "last_updated": "2026-12-05T08:16:26.386226",
+  "last_updated": "2026-12-07T08:48:20.870486",
   "indicators_available": [
     "term_spread",
     "credit_spread",
