@@ -1,26 +1,89 @@
 {
-  "fetched_at": "2026-12-07T08:48:25.426528+00:00",
+  "fetched_at": "2026-12-08T11:10:10.403991+00:00",
   "headlines": [
     {
-      "title": "Gold falls as firm dollar shifts focus to Fed meeting",
-      "source": "Reuters",
-      "published": "2026-12-07T07:49:27+00:00",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNU1g3SFRnd1hrTlpLT2NSb3dPdFVnTlRyc2FVdGx5dUc5Y1N2MTRLWk5iZDVnYlJQeXAzZm83UlhMbzdPX3k4ZUpfWmRGTmhrTVh1aWhrbDdwamtRelUtS29mSlBmU1Q2dFc4eG9yZ0RUVWtfalhUREY0cDVUM2Qyd3NkQklkNERmb1VXNk45TVZJdUtRZDFDWlhzTDJoSXRJ?oc=5",
-      "description": "Gold falls as firm dollar shifts focus to Fed meeting &nbsp;&nbsp; Reuters"
+      "title": "Bank of Korea chief defends rising rates in face of AI boom",
+      "source": "FT",
+      "published": "2026-12-08T10:05:45+00:00",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPYWM3UVNHSkZvenJkcWw1TEN2UFY4ajNGS01lTng2bzUwbnJRVE10VEkwbHFuWjgxTDlkbVcycFdXY1Q3SmxPbWJnWVJMT0dTOW41S0ktT2RzSnpYU0ZqdDdiZzlkdTJoV1c0TFRRaUFGUWh3UHBMWkhKOGxpZ2VzWEMycDI?oc=5",
+      "description": "Bank of Korea chief defends rising rates in face of AI boom &nbsp;&nbsp; Financial Times"
     },
     {
-      "title": "Shares slip in Asia, Nvidia reporting deadline looms",
+      "title": "Stocks bounce as tech selloff eases ahead of key central bank decisions",
       "source": "Reuters",
-      "published": "2026-12-07T06:58:48+00:00",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQRjl1dU1ObkZRWVdHZ1VuZkNpU3NJeW5JS1BtSU95X3lXS01yXzY0MHBNWGZWbzItZTYwYUZBNzY2ZHMxUlMtWm5yUGUwMTduMjFkVWhCd2Y2QmhpaThLNG9hUVRXQ3ZyZnE4WGNPQUw4bko2eGFrdl8xeG14REJkdExaOA?oc=5",
-      "description": "Shares slip in Asia, Nvidia reporting deadline looms &nbsp;&nbsp; Reuters"
+      "published": "2026-12-08T09:40:17+00:00",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNM2hRWHhYbU0zWTZPeGxSVjZjR1hUeER5UGhjV1FzNjAxYkxCTWMydk1HVFhkRnctUzJJbUpMZVFjUEp0N2tEMjFFb1NjVHdtdmFfLVFNbjFsR1ZBWV90X1RuOWJvVld0OTJCWUtMUEpYdHVyNnJuYU9ScUFpeWRVOWkzQQ?oc=5",
+      "description": "Stocks bounce as tech selloff eases ahead of key central bank decisions &nbsp;&nbsp; Reuters"
     },
     {
-      "title": "Dollar stands tall as traders turn to the Fed",
+      "title": "Trump approval holds steady, rating on economy edges higher, Reuters/Ipsos poll finds",
       "source": "Reuters",
-      "published": "2026-12-07T06:53:21+00:00",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUkpndG1uZERWa0Z2RGFEV2c4WGdEQzZXY0dMclppbm54dlJxZ0JmM0FTelgtQmN5OWlEVXViVkpIQVo1c1NVcjdkOTNqUmVOcC1ROUQzaEJ3a3V0Mk9XcU81TFlSQTFtcUhULXdqeTQ1aDVLcWpac0kySEE3S2lVQW1CaWNKWDdDZTNvVg?oc=5",
-      "description": "Dollar stands tall as traders turn to the Fed &nbsp;&nbsp; Reuters"
+      "published": "2026-12-08T08:54:11+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPRmJBTkNmUHE3bFZpbDNZdExwWTE5d2ZjVU11UFJoQ2JyVkxMZmN4TjU3TndPUnlUZjQ0U1RjYUZUTXJ2MTUyV0wwWlFGY0trZV85N1lYMG0wNWk4WVdOXzZpUEVGbTRSRDN4dWZvY19XYnNHdkJIM3JMVHp1ajZ6M3IyY3Y5aGFqdU93UElDU0xudnlKb2Q2R2d0YWZuc2tCSk5BTUpUM2p6QmlzQjlZT3NQVmROdTRxQzdqWVNKYm9qQQ?oc=5",
+      "description": "Trump approval holds steady, rating on economy edges higher, Reuters/Ipsos poll finds &nbsp;&nbsp; Reuters"
+    },
+    {
+      "title": "Gold steady ahead of Fed rate call, US inflation data",
+      "source": "Reuters",
+      "published": "2026-12-08T08:40:10+00:00",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQOXoyVDMweDgyOVNVUzNvV3dlVDRFMFBIb2w1ZEZveWw3eTdidzBrSWJubHBtQWNZZVRaOFdhTEZ6M2k0al9DZWxQUkpRd09VMF9RZWZuVDk1M004Z3QyZnlaX1lhZ1ZMMk1DMGpMOFRmRXljLXNUTWx6WlpjcVQ5RjRzbjk3U0tFbHdvX0tnbWlmMW1DRGVJ?oc=5",
+      "description": "Gold steady ahead of Fed rate call, US inflation data &nbsp;&nbsp; Reuters"
+    },
+    {
+      "title": "Australia's central bank keeps policy restrictive, markets eye earlier easing",
+      "source": "Reuters",
+      "published": "2026-12-08T05:42:08+00:00",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPMHEzcGQ5RG5QN1JVb1lwNEJOM055eXpFWVdfMDNvWGtFNC1IRTVId2xLalE5MFdDZDdCMW83Y25nV0JZdjQxRUlJRjhiT080RWc4REFtSG9JQzdyUkF1TW9keS0zbEdQdjJGZ0lwczR1c2JjU1FJMVExdmZMTzNzaEoxT1M0WmdfZy1pSldpQ0JTend5d0hoYzhUM2tud3FjSnVIWVJqaDVxRG1OZ2pfMEppY1U?oc=5",
+      "description": "Australia's central bank keeps policy restrictive, markets eye earlier easing &nbsp;&nbsp; Reuters"
+    },
+    {
+      "title": "Morning Bid: The Fed after 'peak Trump'",
+      "source": "Reuters",
+      "published": "2026-12-08T05:39:14+00:00",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBEenpzUGFqdVp0aXExUFpyWU9hcXI3MmJMQ2Q5bWtSbXg2YVdFdjJEVjF3QjZleGkxWlM0aUo2al9feU5tNTRhSlVDQWJZX2RjcTYzRXB2RmZkQ3FKR21iNGEyU1NkNVZYb1owUUdlNUtmNmNIeXlxY3NUS0ZPWVE?oc=5",
+      "description": "Morning Bid: The Fed after 'peak Trump' &nbsp;&nbsp; Reuters"
+    },
+    {
+      "title": "Spain’s next PM to inherit slowing economy and mountain of debt",
+      "source": "FT",
+      "published": "2026-12-08T05:00:29+00:00",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNcG9Kd3N0eVMyZXFfcDJIWDlEYmRKTmg3d3BhZFNSdTEyUTA3R1NPZVZlSHlwTkp6RFNWMEVSSVl0LXdHQy0tZTdaVlc3bVFlU0k3SjFMbkM1YWlvZzdmNDBsV2pLNEk3UjZjSVMtWUdIVkpJSkdCUERzSUludjdtSS1KUno?oc=5",
+      "description": "Spain’s next PM to inherit slowing economy and mountain of debt &nbsp;&nbsp; Financial Times"
+    },
+    {
+      "title": "Investment-grade inflation",
+      "source": "FT",
+      "published": "2026-12-08T05:00:08+00:00",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZlI5RzNfbWZQS1lmWU1hTFZRcGNfLU9yZ1BuOUhablZ3X2kyYlBZMzRUVUo0UjNyVVBlSl9scm5hbmhDQVhHR29ZZjQ5TGtzN2F6dDEyUnp1aVR1NG5VNjNmMFhqc2hZQ0I1bDRRSkRsdzVjeHFwdHk5Um5WdDV1bzM3Q3I?oc=5",
+      "description": "Investment-grade inflation &nbsp;&nbsp; Financial Times"
+    },
+    {
+      "title": "Indian shares pause as consolidation continues; oil slides, Fed in focus",
+      "source": "Reuters",
+      "published": "2026-12-08T04:15:59+00:00",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNYS1VRzVhVTJOYlBhQTd2R0ZXdWg3OVJDcFA5UWlwNHBVS2FMQjFNRWt6WkJGSGk3MmQyZFA1TXVFbXJ0Z3ZiRjgtNUxhVW5uaHBQWTA4YXhBaUc5bHQ5WE1RZkt2MGFwM0JoemczZkRMZVNsazU5WGhWbmVleVNZUE96OWlYZkFGYzluMUxtb0dZUGxIclcxN3FR?oc=5",
+      "description": "Indian shares pause as consolidation continues; oil slides, Fed in focus &nbsp;&nbsp; Reuters"
+    },
+    {
+      "title": "Wall Street drops as AI growth worries mount, Tesla tumbles",
+      "source": "Reuters",
+      "published": "2026-12-08T01:17:52+00:00",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSGpWN0Y1bUNFR3Y2RHEySTRFTy1JWEhVWmNXSTk2X1YtY2VXNmV5LWVMajJlNlFDQlFuQkU1Rkl1UmtEQW4zaGN0c2NDaVhHU3FfcXdhU01rSmxkQUd2ZG9xWmhhblAtWmV3c2xXczlmZ3hDQW42RWdlaW42SGVSQTRka0R6YlpQTlFKMklkV0RuM0JKMG51RHJZcXdYMGx0N3VfNFE1OUZRa3FxYkE?oc=5",
+      "description": "Wall Street drops as AI growth worries mount, Tesla tumbles &nbsp;&nbsp; Reuters"
+    },
+    {
+      "title": "The small group flashing a big warning for the UK economy",
+      "source": "FT",
+      "published": "2026-12-07T12:30:43+00:00",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNQnpNN0R1NEtST1EtRG16M2VsQlI1ZWd4emdqSDc0SGdtZ0NXZWkyOHduaDZSTHRITTF2bklZNExUa3lzTVdfQVJQZHFwU1Q1dTlYTWRiMWNIQ0pmaEZpTEJWNFlLYUpZMHZiRmh3RmgwbTZ6UkpnQWtYazQ1aks0dEN0Qk0?oc=5",
+      "description": "The small group flashing a big warning for the UK economy &nbsp;&nbsp; Financial Times"
+    },
+    {
+      "title": "Wall Street begins 23-hour trading",
+      "source": "FT",
+      "published": "2026-12-07T11:57:21+00:00",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPN09TOEYwYnB1SV9DaEJqdGFSV1RWRnBLNUtWX0UxcmU0QjRUS0FSSUVfbmU4NVlxaThYQzJtWUFieFNFUGtHX0VRMHhvd3FKVFhFUV84QllvQ29UdjRQOE43clRxWlotcHdYREtqMGN3WGlIS0ZsRUxIeUdZVjQyYlFSRjg?oc=5",
+      "description": "Wall Street begins 23-hour trading &nbsp;&nbsp; Financial Times"
     },
     {
       "title": "Economists expect back-to-back rate rises from Federal Reserve, FT poll shows",
@@ -30,88 +93,25 @@
       "description": "Economists expect back-to-back rate rises from Federal Reserve, FT poll shows &nbsp;&nbsp; Financial Times"
     },
     {
-      "title": "US stocks begin 23-hour trading in new era for Wall Street",
+      "title": "The bond yield that rules the world",
+      "source": "FT",
+      "published": "2026-12-07T05:01:38+00:00",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQd1hhRTNJc2plNUk0R1VJRElLdVhfTU9lQjZacUdXa0JPTWNvOFd5ZDhQREhJajF0cHdlMnJMS1dMajM0Z3VpY3BfOUc3MTJQUWJ1cW53TjkxVDZvZmwwNnBCWExjUnlxdXpNaV91NFRHU2tPQm5jcEl4VURIazJlX1lsYkM?oc=5",
+      "description": "The bond yield that rules the world &nbsp;&nbsp; Financial Times"
+    },
+    {
+      "title": "UK will finally scrap paper shares next year in digital transformation",
+      "source": "FT",
+      "published": "2026-12-07T05:01:38+00:00",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOUllrdjVqaEJRdlZMWHlIVFA4Y3gtWDJORjJZbGJxMjREVll2dHVQaG1IU2Rmdk1tTmZ4VXBZRnFFU3BLMFp1cURBLWZRU0FreDZKZ1VZXzgzbTR1cmhhNVdXb2tlNzZQZUtqTTNmTjk3cUpPVEtPYmpVdzhEb2VFeV9oQ2g?oc=5",
+      "description": "UK will finally scrap paper shares next year in digital transformation &nbsp;&nbsp; Financial Times"
+    },
+    {
+      "title": "Gold retreats from over two-week high, Fed rate decision in focus",
       "source": "Reuters",
-      "published": "2026-12-07T06:19:59+00:00",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNSjNrUmhFM3BNZmhxLU51THZNZl9DckdMbzB0YUF0QlN6N0F2WklrRU56Y2I4RUc5cFhRRzNMQlVaQU1lZmczNDd1UEk2LXUwS0ZQeVdJZFNHeFZhNzBXTEo0OHQ0b2x2SkxncGJBNDQybTg4UUZyTS1Ta3NIWEFPZDB0RGk5SmlNMTBncQ?oc=5",
-      "description": "US stocks begin 23-hour trading in new era for Wall Street &nbsp;&nbsp; Reuters"
-    },
-    {
-      "title": "Standard Chartered restores digital banking services in some countries after outage",
-      "source": "Reuters",
-      "published": "2026-12-07T06:11:09+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNckxCeTNvZXhHT295ejhicEZBdDZCb2FlVmJJZFFTQVZkNVU1UE5CdXZHUHhXdlB6ZFM1eFFHX1JNWkZybWJPQzBuUXIzTHhkRjYzWGMxb2hSX1VfMjg2MlBVUTd1V2JnLXJ4UWwtSi1MWDlfdmpBZEE2cFpZcGlLbG4xcnJUWmI0cmJ2X3lWUVVIYW9FVURCS2xlVDhUZmM0SGd3T21wRmljWnBFeDdnMmlpY0lza19pLVdaOE1aOGZkNi1zN2NidVZn?oc=5",
-      "description": "Standard Chartered restores digital banking services in some countries after outage &nbsp;&nbsp; Reuters"
-    },
-    {
-      "title": "Oil rises over $1 a barrel on supply concerns, tanker attacks",
-      "source": "Reuters",
-      "published": "2026-12-07T05:17:17+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPU2xEOUVaLU81akVkdzBqc0NJRVUzOElhT3RPOUE3NHhEekhwTnZVaFliT0xmQ2l6N3JOSkJ0b2ZMRnRULXNweWo2V3haQ1hLTWkzTzhoUmhxUm82UUZmRG1wS2Zja0o1OFNLSWFLeXlaemE0UDhxXzlKS1dRVEt4MGoxUFl4WHBBdDJuNjdUX3RGM1pxT2R4UHBhUWxSVDFhd1g5dUVrXzc2UGVjMm9md1AyZHZlSllk?oc=5",
-      "description": "Oil rises over $1 a barrel on supply concerns, tanker attacks &nbsp;&nbsp; Reuters"
-    },
-    {
-      "title": "Wall Street begins 23-hour trading",
-      "source": "FT",
-      "published": "2026-12-07T05:16:56+00:00",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPN09TOEYwYnB1SV9DaEJqdGFSV1RWRnBLNUtWX0UxcmU0QjRUS0FSSUVfbmU4NVlxaThYQzJtWUFieFNFUGtHX0VRMHhvd3FKVFhFUV84QllvQ29UdjRQOE43clRxWlotcHdYREtqMGN3WGlIS0ZsRUxIeUdZVjQyYlFSRjg?oc=5",
-      "description": "Wall Street begins 23-hour trading &nbsp;&nbsp; Financial Times"
-    },
-    {
-      "title": "Healthcare stocks prove an antidote to tech tremors",
-      "source": "Reuters",
-      "published": "2026-12-07T05:11:57+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNS3Jqc1oyemdfMmM3d2FHWGVneUZabUhpOFg3TjhPOVZNU3JQT3lUUlBWQmZ1eUltN2haanpQSFFGaXpXVWkxT0hoSkVJc1ZhNUxJaHlZaGM0cFdhNnpOWkJhM3NBNnF0Rmt4Y3ZSNkhuemlzczhGcUMyUnpVSkMwZkwzb0tQV3EzZHAycjVNaGdrTXhxUWd4Q3JPcWZOYVRlRTF3?oc=5",
-      "description": "Healthcare stocks prove an antidote to tech tremors &nbsp;&nbsp; Reuters"
-    },
-    {
-      "title": "UK watchdogs to set out rules for tokenised markets by 2028",
-      "source": "Reuters",
-      "published": "2026-12-07T00:04:13+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOVm9OZ1o3WW5SR2FyU3pMUC1FV1MyUXlWcDhEOW1zbnN0OGpMODFmdXVxd1JBNy1nUGNQd2pEc1liUDhEQndWZW93ZF9nUDVmR0xUUUlQQ2FwbV9LU2NWeGNtSEstUm44RDJIbkc4U1l0TnNyRmJKdGdZSnotV2w3aGJ1NjlfQllhQm1YZ25MUldnRDhhMnVuampsalJUT282ZkN3VVRHVnI?oc=5",
-      "description": "UK watchdogs to set out rules for tokenised markets by 2028 &nbsp;&nbsp; Reuters"
-    },
-    {
-      "title": "Washington the focus with Fed rate decision and shutdown threat",
-      "source": "FT",
-      "published": "2026-12-06T18:15:09+00:00",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQQ0psVXNmWVJ4bEFfOVZJYm9wc2hYYlRUWXBIRXBNblJ2NnFobWZ0bGN3enlBcXNVZUFkOHY5M2VRZ2FvTmJXWE5vTWRJSWY5M1R1MmhSWGRiOFRqYkxVN0h6akQyMzBmSDBtNWtod3FpeTl4SXZKYU1QWTI0cDNKMFZlWDk?oc=5",
-      "description": "Washington the focus with Fed rate decision and shutdown threat &nbsp;&nbsp; Financial Times"
-    },
-    {
-      "title": "The US Fed should hold its nerve on inflation",
-      "source": "FT",
-      "published": "2026-12-06T12:00:07+00:00",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNTmpUQnEtS25YTU1ZM25qVVdOUURoM3FqSDJqYjZOOUtsbFAxcE5TNFA3WXpld3BFY28wQTdWcm9GUEQ4ZlVWaHJkR3Bnb3NlcXJ5MGE1NFpCanJjQ2ZIbXlBOE9HX3dmd191emRkczBwcnpiZjVvbTJ4NElSWG9XRm9xZ0s?oc=5",
-      "description": "The US Fed should hold its nerve on inflation &nbsp;&nbsp; Financial Times"
-    },
-    {
-      "title": "How Poland caught up with Japan and Britain",
-      "source": "FT",
-      "published": "2026-12-06T12:00:07+00:00",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNb2lfSzhYbXctd1JhSTdUX2Q4VF9EQ0RYRnlnc0hnNDlrcDYtcmVfOVZ2blB4OVlNVFlmdVFGbXBWby1KTDdWVlQ1MWNkSER4aGdQdDFUU25GaHdxcDdHMjFRck15S201V0M3eDZzZ2ExbmZvd05WNlVZNEtzUmNtdWU4Ukc?oc=5",
-      "description": "How Poland caught up with Japan and Britain &nbsp;&nbsp; Financial Times"
-    },
-    {
-      "title": "Will the Fed drop any hints about the path of interest rates in 2027?",
-      "source": "FT",
-      "published": "2026-12-06T12:00:07+00:00",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOWk9abmxVMHRhZEVCdm1WaGYwWFVOelFuT1g3ZGVRSlBQS3BIVEZMVnFibEhLQlNMZkpNa2MtOEtibk9BallfOHMxczJLTWpfb2lSUS1vdGJsSElNWFMwTEJlQVdhTkw2MlZBZkhxd3BxemFMSmdNMHBia25SeFNSbDBlRnY?oc=5",
-      "description": "Will the Fed drop any hints about the path of interest rates in 2027? &nbsp;&nbsp; Financial Times"
-    },
-    {
-      "title": "The mighty dollar is back",
-      "source": "FT",
-      "published": "2026-12-06T09:15:46+00:00",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPWVVhdmZOdkhZblBEVE9TX1NZbm1teV9YbGthaGFvazRWcmNHcVdTUzBsdjRxRmJlSzBqMkVpSVR2T2pfTTA2d004S0ZpanNhbnJqcnAtekVXaDR0ZG5PeHB1cC1IdXh0cE1XaTdsSDkzdU5yUnM5MmRuYng2ZGprSThMNHg?oc=5",
-      "description": "The mighty dollar is back &nbsp;&nbsp; Financial Times"
-    },
-    {
-      "title": "Wall Street prepares to pull an all-nighter on stock trading",
-      "source": "FT",
-      "published": "2026-12-06T05:01:09+00:00",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOcmwzQUhzWXlhRTZld2ZubEI1dDJOaVY1RWplemxrSG9ncDJBUFpFRFVfc0hvbnA5eEFBZk1xNG9obnV1OTVNTkFDUTk2NDRDZW1GUi1QaFJMdktKTkNhVWd0TDVqc0l2V2tNT19YY1BTelpzTGlpTmhJUGR1ejZYZ1hTQms?oc=5",
-      "description": "Wall Street prepares to pull an all-nighter on stock trading &nbsp;&nbsp; Financial Times"
+      "published": "2026-12-07T02:20:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNU1g3SFRnd1hrTlpLT2NSb3dPdFVnTlRyc2FVdGx5dUc5Y1N2MTRLWk5iZDVnYlJQeXAzZm83UlhMbzdPX3k4ZUpfWmRGTmhrTVh1aWhrbDdwamtRelUtS29mSlBmU1Q2dFc4eG9yZ0RUVWtfalhUREY0cDVUM2Qyd3NkQklkNERmb1VXNk45TVZJdUtRZDFDWlhzTDJoSXRJ?oc=5",
+      "description": "Gold retreats from over two-week high, Fed rate decision in focus &nbsp;&nbsp; Reuters"
     }
   ]
 }
