@@ -1,131 +1,117 @@
 {
-  "fetched_at": "2026-12-10T14:46:21.487604+00:00",
+  "fetched_at": "2026-12-11T15:37:57.332455+00:00",
   "headlines": [
     {
-      "title": "Gold on track for biggest intraday decline in over two weeks as Fed outlook weighs",
+      "title": "Gold rebounds as dollar, Treasury yields retreat, on track for weekly loss",
       "source": "Reuters",
-      "published": "2026-12-10T14:33:39+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxORldfMC1ycDBqODdPN3NQRTZYLVJnenY5YmxJcm1sUTN2aU50blFYUWxpSWRQUldWT0ZEWEJpMEI2eDBRSGxuc3k5NEx4TTFVTVZyNjhURHlaNmxZUjZxdnBUc3ppQ2tGTkpWWVVqNjFia2I4S0dmLWFBS3ZTM0V6QWtpcG92V29QV2lLTFhFZUtYWlJObWRJdXlNN3JCQTBuRmNR?oc=5",
-      "description": "Gold on track for biggest intraday decline in over two weeks as Fed outlook weighs &nbsp;&nbsp; Reuters"
+      "published": "2026-12-11T14:38:56+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOT3J5LWhXT01JekxvZlpHNC02VkpuS1pTTXBJbXR4Q0JnbDJyaVhiMk00X3Q3UGt4R3BpVmVaY3h6a2JrWUNnTG1MeFNkdzJSV0hucFVhM3Fhd1dHaEUydHRTajlRRVBfX0lGcTJUNWdCUkUxSkRiMUQzc0M3U0pqZU03QVV0ZUo2WHZzNEt3MnBFZnlGc1dNT2dNbnRsSXJoT3ZjaWdZQnI?oc=5",
+      "description": "Gold rebounds as dollar, Treasury yields retreat, on track for weekly loss &nbsp;&nbsp; Reuters"
     },
     {
-      "title": "US futures fall after hawkish Fed as inflation test looms",
+      "title": "Australia PM to meet AI CEOs as cyberattack surge threatens economy",
       "source": "Reuters",
-      "published": "2026-12-10T13:54:12+00:00",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1PbVRRbzZDZXZrUXNNOVNteFhjMDZlejdqMFREclFDS3V4cGtyQjVSWXlIVUJLVlk1Sk10MmRYZFVsV0hCX0VGR2VSbWQ2WDVZbmVfZVd0ZGdwOHVOWVNTVVVVRTdRSEFqN2o0OGxQTHpUUzBUellvZmZVaw?oc=5",
-      "description": "US futures fall after hawkish Fed as inflation test looms &nbsp;&nbsp; Reuters"
+      "published": "2026-12-11T13:31:04+00:00",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPVUlBME1RNnRCcVJ4LTRRWERYRHNDZDctTU9MN3JyMW00bUdGN2ZQQ1J4TUhZQmZtc2xqRGFfdFpQZmlMNWQxZUhnazhkM0lJY2g4VHdySmdLY2hSX1NkMEo5bmJ5ZmJJUE9QZWJ2VTJhSnEtc1hTNGFBUWhmR29KYTZxcmZEUzJvNWt6WkVrNVdXd0s0MWtzRmxXQWhQSmNkaVNwaWl4MG0tcFZrRDdB?oc=5",
+      "description": "Australia PM to meet AI CEOs as cyberattack surge threatens economy &nbsp;&nbsp; Reuters"
     },
     {
-      "title": "US inflation held steady at 3.7% in November",
+      "title": "AI debt binge is starting to rattle credit markets",
+      "source": "Reuters",
+      "published": "2026-12-11T12:29:24+00:00",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNYnRwUExsamI2Y0Z4eXUtYUFwdzh3OEVrblhaellyUXZZWjlyQ295UThKSm5QdW1EQXlxM0lGOGRTMXBrNnhFRUxCUFFBY3lnSEdObGVBQUU4cmc3VzRLMmNLdnhJMllDdVk1cE9taFg1OERHMUZROUFzUFFZcG40azNDd3hFbzJHSFZxaXdxWHQyR2pORWVpNS1CRG9faUk1MWhMdWJn?oc=5",
+      "description": "AI debt binge is starting to rattle credit markets &nbsp;&nbsp; Reuters"
+    },
+    {
+      "title": "US futures bounce but AI selloff knocks Asia and Europe",
+      "source": "Reuters",
+      "published": "2026-12-11T12:14:17+00:00",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE15dE56NEt0ZENsY081YmJuaHhqdUlzQTFXaEg4Wmt6NWZOYzlSNklWWDM0NHVsblpsanp1aDNibDNUdnZDWFhDRmtyeDI0a21tdE9wc1lnZ3d3NTc5X25WckxmSnFxVUs4U1VwZ2dGblktWGZ2cFpyVktoTQ?oc=5",
+      "description": "US futures bounce but AI selloff knocks Asia and Europe &nbsp;&nbsp; Reuters"
+    },
+    {
+      "title": "UK economy stalls in October but AI-linked sectors race ahead",
+      "source": "Reuters",
+      "published": "2026-12-11T09:08:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQSy1nSVBrYW5pRERPUDYxeGRGamRtSjk1YnJLcF9Bcm95eFhLeHhSVURHaGtYME1MUUV0bWVYQU9kNTBaWWlTMjVFMlIyM1V4eVE3Ul9RQW5VaGRuZmxEMTM0d1k3OGNEaXJNQXNNeFI3T0pKTGdaMFVEcUxQT1J1WHpyX05Fdw?oc=5",
+      "description": "UK economy stalls in October but AI-linked sectors race ahead &nbsp;&nbsp; Reuters"
+    },
+    {
+      "title": "UK economy unexpectedly failed to grow in October",
+      "source": "FT",
+      "published": "2026-12-11T07:01:41+00:00",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNODhMb3hGMmVTcklQRUlPNDU0c3ZhY0NwU0xiM2pCMzIta3NPRVdKVXp0aUdKeEpZUGF6MjBkdW1JaW5STnZvY0JzSkpqdlhQZi1SQnE3UWpGcWg5UmVLREhrdFVrWnVuQlA2dnJqajRfckoyclZSVFJGMGJFRG9uRjB6UXk?oc=5",
+      "description": "UK economy unexpectedly failed to grow in October &nbsp;&nbsp; Financial Times"
+    },
+    {
+      "title": "Emerging markets aren’t what you think",
+      "source": "FT",
+      "published": "2026-12-11T05:00:12+00:00",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQTzRLQU52Y1A1azFfZm9oNFNPYW9vQ1R1eW5mMjlSbUZDYmQ3ZHdtc29VVWdKaG9ERWhrSDE1czN4U0QxR0FjcXZJYVRVOEhkY2EzU2lhUlg2Q0ZQRFNjMi1RMnVUczFOZWs3MmlrQ2Q3YWVPR09CRTU5M09WNjBSTFZOMnE?oc=5",
+      "description": "Emerging markets aren’t what you think &nbsp;&nbsp; Financial Times"
+    },
+    {
+      "title": "Tech stocks stabilise after sharp sell-off",
+      "source": "FT",
+      "published": "2026-12-11T03:21:24+00:00",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNNC1jOEs5cTd2M3dlcjFpZWJkOGRYaENTOHhRdDgxb1F5TmFaYnJvRWE3UVMzOEpDQUtuR296dzJWRWI0MktVQ0wtSzdFRjJReC1zZFBTbXltNndkQUVLM0VLcjRTZGxaMXR3WXE5UXdnSFoyaGZFZ3VZM1NTa0VWT2d4YTY?oc=5",
+      "description": "Tech stocks stabilise after sharp sell-off &nbsp;&nbsp; Financial Times"
+    },
+    {
+      "title": "COMMENTARY: Trading Day: Stocks sink, dollar in the pink",
+      "source": "Reuters",
+      "published": "2026-12-10T22:22:39+00:00",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQVkhUUjMtakZYbl9zZzgweFVBWGszbFBUMlpnNDQ0ZUZBeDdyenloOXJXbGFib1lZQk9CVldvTFZ1NWxobUZwVV9aZEk3LVg0Tld2ajI3TWdnV1ZxcW1vNVNueEUxLXVPSXBhdnctc1IzLWJZYlRubEdTS2ZzUmh2ZmFKMEFKRll1VGZDTFphbzAtVkxGbkt6bk9YTk5FV3VnT1JCNDhB?oc=5",
+      "description": "COMMENTARY: Trading Day: Stocks sink, dollar in the pink &nbsp;&nbsp; Reuters"
+    },
+    {
+      "title": "Brazil taps low Chinese interest rates with its first ‘panda bond’",
+      "source": "FT",
+      "published": "2026-12-10T16:23:50+00:00",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOWG1jb2Y2RmFLYkE5U1Nxbm8wdWJMam1yVmRiaUF2Y3JzRjRBZmhnbXJDalhMOU45cUJVRW5rS0x0V25YVDZ5aV9TTXBhMEpGaExackxZMDQ4WXZ0OTlwbXlqWG1QTzhYaF96alBXdGVoNnRtcFlULUd0YW44OVF3MDRVSUM?oc=5",
+      "description": "Brazil taps low Chinese interest rates with its first ‘panda bond’ &nbsp;&nbsp; Financial Times"
+    },
+    {
+      "title": "Wall Street banks given $60bn capital boost by final Basel rules",
+      "source": "FT",
+      "published": "2026-12-10T15:24:23+00:00",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNd096THpHdGFYNFFUWFRpQ1RpSWVpTUVFZnBPOWUtUDVEOW9sS3lsR2dUOHJLcUVmbC04WmN0UGgxeWtPLWRTaDB6eEJ5VFp4NGFoQU5kNTBOMVB0dkRyeVl3VER0UHJLVHNYaWVTb1J2aFBYb1FhOWFfTUhQeTR4TXRzQVI?oc=5",
+      "description": "Wall Street banks given $60bn capital boost by final Basel rules &nbsp;&nbsp; Financial Times"
+    },
+    {
+      "title": "Putin on Ukraine war, the Russian economy and relations with the US",
+      "source": "Reuters",
+      "published": "2026-12-10T14:53:58+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQWS1CTXFIYmw5RkcyWGlqWjF4c3pRZHVVOW1Bd3JyZEJtNHdFdEVsVXcxUFdaM1dESWVYdjJxeHVvdldPdFcxaFdSbDMyQlNQaUxSeGZjcDhWMU90dnJILUxjdXRyZDQ4T2QxbFR4M20xb1VpXzdQc1g5cG1QSV9LdGJ1OEtNX1Jqem9mMGlEdzF2VlQ3LVhReWVVSEkzZW5KOXVUVGhWZk84aGw4Smk2MG5LU0pwN212TC1mVEFQU3JaTkI4SnI5OA?oc=5",
+      "description": "Putin on Ukraine war, the Russian economy and relations with the US &nbsp;&nbsp; Reuters"
+    },
+    {
+      "title": "Federal Reserve ignores Donald Trump’s demands for deep interest rate cuts",
+      "source": "FT",
+      "published": "2026-12-10T14:00:09+00:00",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQMEF5Q2VIblc0OEt2MmVKbTQtR09Jd3lEVUd5cUROUWhtOEVEbnpZeDc3cGx3QTRSb3BXbUJJUC1QTmVKT1BBYUtRUXNIYlhCVG9iWm8wbzFYdDZvSks2bW8zcm1FNXJpSTUyc3RuVG5HYkd5SGRRNUJGUlBSWWxBSkVvLTQ?oc=5",
+      "description": "Federal Reserve ignores Donald Trump’s demands for deep interest rate cuts &nbsp;&nbsp; Financial Times"
+    },
+    {
+      "title": "US inflation lodged at 3.7% as price rises pulse across American economy",
       "source": "FT",
       "published": "2026-12-10T13:30:53+00:00",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPY2QxTVdjc1gxdkJfSE83a2NEMmhZcmhCNXJ1aWp0cUVDV2czZnMwVlp5bTkyQkI5TnRTdEtHdjIzNGtBN1RKSUJ4Znl1cGVuSlFjT1pQeUdJOWlWYVBlQ2dubm9LbUZ3UXNoa29LaXdpS202X3piU1JpejdEQi1MXzl3cFQ?oc=5",
-      "description": "US inflation held steady at 3.7% in November &nbsp;&nbsp; Financial Times"
+      "description": "US inflation lodged at 3.7% as price rises pulse across American economy &nbsp;&nbsp; Financial Times"
     },
     {
-      "title": "Investors brace for growth risks as Fed signals more rate hikes",
+      "title": "Turkey holds interest rates after foreign reserves drop",
+      "source": "FT",
+      "published": "2026-12-10T13:21:33+00:00",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZjRPcU9Ia2VmR0IzQ0xERDZxR01jd2kyMTh1OXpuZTNveGIyR193WDRwTjdlVmlkN3NrZ2gyVkxlZzc0bUlHeE93UUljdU1SekI3OXhlRXVDX2F3RVZrbkNGWjRmWW1JeERZRmYxOTFLQm00aV81di0yV2toU1hkdzU4OEg?oc=5",
+      "description": "Turkey holds interest rates after foreign reserves drop &nbsp;&nbsp; Financial Times"
+    },
+    {
+      "title": "Wall St tumbles around 3% as AI fears jolt tech, more rate hikes seen",
       "source": "Reuters",
-      "published": "2026-12-10T12:06:48+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPeEVkVGg5TEtUNFlQVjRXd0YzcVJzM0NEdzNDVEhqNFNTVVBJaENMVnBodHVyeWEzUENLeWtiZ3pRekhzTnVLbUZNMC0yaHdFY3dGbm9PUnBHd1BMdzA3VXNDWXNVZ05lN2NpQkJnZGtiU2ZhbHBhZlMxSnRVMGpFbmVHRW1pYlVLd0hBRnhOdzl1ZDB6X1JGNUlBQXAyeWx6Nk1z?oc=5",
-      "description": "Investors brace for growth risks as Fed signals more rate hikes &nbsp;&nbsp; Reuters"
-    },
-    {
-      "title": "COMMENTARY: Morning Bid: Fed delivers lump of coal",
-      "source": "Reuters",
-      "published": "2026-12-10T11:45:29+00:00",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNcUpVNW1jNjkyUkpCb2xSUHd0MENycUZtOG9CTUxlNzFHanotRFJrU0lOMWQyTmJRc28yUjUxUFBqTW50VUJ0b3V5d2F2RVFaNjYtaUp6SkhNZGVsc3JiX0hERVpsVE96UUt3YUs5bS1BV0RTMnJ0Tm5odXRGY2VxYUU0QU9NTlRsYkVzc1g0aUxBYmVibzJR?oc=5",
-      "description": "COMMENTARY: Morning Bid: Fed delivers lump of coal &nbsp;&nbsp; Reuters"
-    },
-    {
-      "title": "PODCAST: The Fed holds its ground",
-      "source": "Reuters",
-      "published": "2026-12-10T11:17:09+00:00",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPN2V1WHRyS3pvSnlyYkYyTnFQbzZZVmNraHUzazRiX1B3d3h5RkN1ZU5yUk9iMmVoXzc5ZUlTSHJ6R3ZLcnRkWXl2Ri1wTHI4a0pGeldfakp5QlUxX29vaGpwOW8wYzgybkd1ZVFHX1pVTTU1MnhyMHBCVUE0aFFPcGJsdXNXc2IxTlNyRnVR?oc=5",
-      "description": "PODCAST: The Fed holds its ground &nbsp;&nbsp; Reuters"
-    },
-    {
-      "title": "IT, Reliance lead decline as Indian shares fall after US rate hike",
-      "source": "Reuters",
-      "published": "2026-12-10T10:22:03+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOcWxNQlZHWndidDNrSkZJT3FXa3lCamIwQzFUR2lBdV85R2RKcVJPTWJGaDFSMHkwdVhCWDFqSTNJcVZJYy16QlpZTDJ3eUdJbEx1b3hxTXVjMjRuemQtNmdkcnNLSlJ3ZnRnRVl2RmdrUVVXU0hVam4tcmI3a08yS3dQNFVvNlhrOWphYjFlSUpWSFl6ZFFNMVd6TW9kVUN6Ui1rMWg1YldUWXM?oc=5",
-      "description": "IT, Reliance lead decline as Indian shares fall after US rate hike &nbsp;&nbsp; Reuters"
-    },
-    {
-      "title": "US stocks set to fall after Fed decision",
-      "source": "FT",
-      "published": "2026-12-10T02:14:12+00:00",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPQ0RjTjlndUROampHTlhNZlBMVF8xMExqMWxVTU9CTkxsY2dxZjB5ZHhick1mZ053SHFRb1lDUVpqS0tJLWxoV1NRV0RQZU5Dd1ZNU05oeEo3ZmtNY0tSU3JxVkhSTlJBb1daYkcxVjdQZVU4LXN5VEh0SEpacEhGVnN0ZFk?oc=5",
-      "description": "US stocks set to fall after Fed decision &nbsp;&nbsp; Financial Times"
-    },
-    {
-      "title": "US House passes ban on government officials buying stocks",
-      "source": "Reuters",
-      "published": "2026-12-10T00:20:26+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQT0UwWF9heGl3dG0wakY4NVotbUFqQk10V0JOMmRJZ3RwY1lLVEZfaEdrZUo2SVQwYXhJWnk1WUxBQm5hRTJuOGoyWUxxb2hjYmR6Zl9mUU5MY0g5Y2dNWTFWanZ6ZkNxWHBQcUdXU3dkYjVBdGhDLVladmlaSWt3aGE3MUpWQ19odW00WHV6THVWYzZJWXRjeU0wZUpMQkhDRjJnX3JPMGdkSjg?oc=5",
-      "description": "US House passes ban on government officials buying stocks &nbsp;&nbsp; Reuters"
-    },
-    {
-      "title": "Brompton slides to biggest-ever loss as bike industry hits the skids",
-      "source": "FT",
-      "published": "2026-12-10T00:01:01+00:00",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9saElUSVJRTzc0cE9fanhGeHJpNnZPMlNsb19TYml4Q1FwdG9rNUplRFFFRVd2OHJBaFN5M3I3ZnFnV1VDeGZWZmRHbm54YzRpcGVsQmh5ZzZtb0RxcUlnanJXeUhnN2pJeDlOak1oakc?oc=5",
-      "description": "Brompton slides to biggest-ever loss as bike industry hits the skids &nbsp;&nbsp; Financial Times"
-    },
-    {
-      "title": "VIEW Fed unanimously raises rates; Treasury yields pull back",
-      "source": "Reuters",
-      "published": "2026-12-09T22:21:45+00:00",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPYm1zeERaeTgxcy1oSkRKMVhxRGlVYlBiOFVJZUpuM2VzWWRreW9xZnc2VUpudnExUHpRV2lrd3cwNHUzZUdfaUdmai1qMkNSS2dDTDdTRkR5M0RfcUR1UGdnNDA1X05IVm1zWnVRYVhzSDdic2htVVlYSWlRaE9PdFVTdDVFWU9PVU5pVVl0Uk51bk5zXzg3ajNmaw?oc=5",
-      "description": "VIEW Fed unanimously raises rates; Treasury yields pull back &nbsp;&nbsp; Reuters"
-    },
-    {
-      "title": "Federal Reserve defies Trump with interest rate rise and ‘hawkish’ projections",
-      "source": "FT",
-      "published": "2026-12-09T21:48:49+00:00",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQRjdrLXVuQjAzYzFtU1N0R0gwVWpMekZqWWxHdFdRVDRsQVI0d3FOeG9Mbmppa3BtOXJQdWt3bEhaU0ZKaHlUZi14YXFmb0xTaEprcTl5aUI5Y2IyYlk0Z2hiZHFCWGljdzJMQUlwc1ZQQThiNklfYzNXRHltU2NhUjY4cDc?oc=5",
-      "description": "Federal Reserve defies Trump with interest rate rise and ‘hawkish’ projections &nbsp;&nbsp; Financial Times"
-    },
-    {
-      "title": "FirstFT: Trump’s fury at the Fed",
-      "source": "FT",
-      "published": "2026-12-09T21:33:55+00:00",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQUTVpLUVkYWRXdnBfQUZkdkFqaWVXNzk1VjMyRFRocDBlbGl1eEV5X29LN0FrZ0tTY1lmZkljMFpfemRjSVJ2WG8yODE5MVd6Y25hcV9WU3U0S3FxNUVwbjV0T2hreDRQSnU1TDNxZmVhTDVMUFJJSC1wdzNxNE1VUjdKN24?oc=5",
-      "description": "FirstFT: Trump’s fury at the Fed &nbsp;&nbsp; Financial Times"
-    },
-    {
-      "title": "Federal Reserve issues FOMC statement",
-      "source": "Fed FOMC",
-      "published": "2026-12-09T19:00:00+00:00",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
-      "description": "Federal Reserve issues FOMC statement"
-    },
-    {
-      "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
-      "source": "Fed FOMC",
-      "published": "2026-12-09T19:00:00+00:00",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
-      "description": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting"
-    },
-    {
-      "title": "Trump aide Natalie Harp emailed Fed officials to demand rate cut",
-      "source": "FT",
-      "published": "2026-12-09T08:41:32+00:00",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPU0xCdTE5dVFhZS1DWVlwVFNNQ0gxOGJOT2Q2ZHB6eVM1WkZ3WEhZdUoxUnREd2ZkcUlrcnFaeW9ab3B4bWZPTWp6Yno5V3p5c3h4MDQ3OUN0Y0NCQ0xTaUpLVmtGY0VPNzZpLXd4TTk5SmNXYWFWdThuR0dIQ2d2cVNFclo?oc=5",
-      "description": "Trump aide Natalie Harp emailed Fed officials to demand rate cut &nbsp;&nbsp; Financial Times"
-    },
-    {
-      "title": "US stocks waver ahead of Fed decision",
-      "source": "FT",
-      "published": "2026-12-09T08:29:30+00:00",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQUWlkeVkwUU85OXh6aWhXM0NIR2ZfSENibXk5dWVUaV9CQnk1YkJqRmduQ2t6eW9hR2FtUVhqMG50MkxTc1JPcnI3azVEc3ZrRFFtWGhIYlJ0VHhBeWR2el9ObmhyOHU5Ymg2TTBsR083WlRaUkRGdHpnSU40ZEF5V1ZuXzE?oc=5",
-      "description": "US stocks waver ahead of Fed decision &nbsp;&nbsp; Financial Times"
-    },
-    {
-      "title": "Investors bet on higher interest rates into 2029",
-      "source": "FT",
-      "published": "2026-12-09T05:01:20+00:00",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPMTFiMkdMcVdiNFh1R0RLNzR3ZFpxMXFwVGVnT3FOd3d6d2QyNEh5d0duUFZhM2hnZXE3YTZvWGREOXZBdXBEa1NlbUw1T3pTN2hpdm1hM2ItUXRmTm1adEVKSUhNUjNRelEtSGZncjJsMDJiYWpXWU1ITWw4YjhHRkw3TEg?oc=5",
-      "description": "Investors bet on higher interest rates into 2029 &nbsp;&nbsp; Financial Times"
+      "published": "2026-12-10T10:54:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWDdDZ2hodmNZQ3dVQmVNajJUalNUekI1anpPUUJhZDg2aENDRUl6dXVZVjAwemhDT0pBVUhiU0JZQ1VTVGdyeTV3bThRbk1ZLVBPMndZM3JTUWtzUllOZWVzb091V3Vwem5sSFN0LU5oSkJFME83TGQwUElITmlWcHgyUE1DSFROZllqd1d5OFJMVnJERmtQczkwWFp5VVVqUjVYVGV3Y29yQQ?oc=5",
+      "description": "Wall St tumbles around 3% as AI fears jolt tech, more rate hikes seen &nbsp;&nbsp; Reuters"
     }
   ]
 }

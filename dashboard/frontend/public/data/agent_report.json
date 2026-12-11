@@ -1,35 +1,37 @@
 {
-  "timestamp": "2026-12-10T14:46:22.713458+00:00",
+  "timestamp": "2026-12-11T15:37:58.922761+00:00",
   "risk_score": 100,
   "risk_level": "critical",
-  "ml_probability": 0.9276,
+  "ml_probability": 0.8924,
   "signal_basis": "共振放大",
   "themes": {
     "rates_fed": {
-      "summary": "利率/央行政策不确定性主题命中 10 条标题。新闻面偏风险偏好压制，对模型高概率形成共振。",
+      "summary": "利率/央行政策不确定性主题命中 8 条标题。新闻面偏风险偏好压制，对模型高概率形成共振。",
       "signal": "risk-off"
     },
     "geopolitics_energy": {
-      "summary": "今日无明显相关信号。",
-      "signal": "neutral"
+      "summary": "地缘政治/能源冲击主题命中 2 条标题。新闻面偏风险偏好压制，对模型高概率形成共振。",
+      "signal": "risk-off"
     },
     "equities_earnings": {
-      "summary": "增长放缓/衰退担忧主题命中 1 条标题。新闻面偏风险偏好压制，对模型高概率形成共振。",
+      "summary": "波动率/市场抛售主题命中 2 条标题。新闻面偏风险偏好压制，对模型高概率形成共振。",
       "signal": "risk-off"
     },
     "credit_liquidity": {
-      "summary": "今日无明显相关信号。",
-      "signal": "neutral"
+      "summary": "信用/银行体系压力主题命中 2 条标题。新闻面偏风险偏好压制，对模型高概率形成共振。",
+      "signal": "risk-off"
     }
   },
   "key_risks": [
-    "利率/央行政策不确定性（标题命中 10）",
-    "增长放缓/衰退担忧（标题命中 1）",
-    "ML 未来20日>5%回撤概率 92.8%",
+    "利率/央行政策不确定性（标题命中 8）",
+    "信用/银行体系压力（标题命中 2）",
+    "地缘政治/能源冲击（标题命中 2）",
+    "波动率/市场抛售（标题命中 2）",
+    "ML 未来20日>5%回撤概率 89.2%",
     "模型信号处于 elevated/high 区间，需提高仓位审视频率"
   ],
-  "news_analysis": "今日共纳入 18 条财经标题，主导主题为：利率/央行政策不确定性、增长放缓/衰退担忧。代表性标题：Gold on track for biggest intraday decline in over two weeks as Fed outlook weighs；US futures fall after hawkish Fed as inflation test looms；US inflation held steady at 3.7% in November。新闻面偏风险偏好压制，对模型高概率形成共振。",
+  "news_analysis": "今日共纳入 16 条财经标题，主导主题为：利率/央行政策不确定性、信用/银行体系压力、地缘政治/能源冲击、波动率/市场抛售。代表性标题：Gold rebounds as dollar, Treasury yields retreat, on track for weekly loss；Australia PM to meet AI CEOs as cyberattack surge threatens economy；AI debt binge is starting to rattle credit markets。新闻面偏风险偏好压制，对模型高概率形成共振。",
   "recommendation": "建议降低新增风险暴露、检查对冲覆盖与杠杆；对高 beta 与流动性较差资产提高减仓优先级，并跟踪利率决议/地缘进展的日内冲击。",
-  "reasoning": "[anthropic 调用失败，已回退 local] 400 This organization has been disabled. An organization admin can appeal at https://console.anthropic.com/appeal (Reference: TS-01a233ee-4ab6-72f9-92a4-2ada0f5f4ea4) (error_code: organization_on_hold, request_id: req_011ChtE6YBt93vreTT7NRzrv, path: /v1/messages, type: invalid_request_error)\n\n{\n  \"error_code\": \"organization_on_hold\",\n  \"appeal_url\": \"https://console.anthropic.com/appeal\"\n}\n本地规则引擎：score = ML×100 (92.8) + 新闻主题调整 (+16.0) → 100。主题命中：利率/央行政策不确定性、增长放缓/衰退担忧；缓和词命中 0。provider=local（无需 API）。",
+  "reasoning": "[anthropic 调用失败，已回退 local] 400 This organization has been disabled. An organization admin can appeal at https://console.anthropic.com/appeal (Reference: TS-01a233ee-4ab6-72f9-92a4-2ada0f5f4ea4) (error_code: organization_on_hold, request_id: req_011ChvBqh1oztZxmxYfd5Cvy, path: /v1/messages, type: invalid_request_error)\n\n{\n  \"error_code\": \"organization_on_hold\",\n  \"appeal_url\": \"https://console.anthropic.com/appeal\"\n}\n本地规则引擎：score = ML×100 (89.2) + 新闻主题调整 (+18.0) → 100。主题命中：利率/央行政策不确定性、信用/银行体系压力、地缘政治/能源冲击、波动率/市场抛售；缓和词命中 2。provider=local（无需 API）。",
   "provider": "local(fallback_from_anthropic)"
 }
