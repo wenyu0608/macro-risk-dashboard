@@ -10,7 +10,7 @@
     },
     "vix": {
       "level": "warning",
-      "message": "VIX elevated: 23.2"
+      "message": "VIX elevated: 24.5"
     },
     "absorption_ratio": {
       "level": "danger",
@@ -18,10 +18,10 @@
     },
     "turbulence": {
       "level": "ok",
-      "message": "Normal: 4.0"
+      "message": "Normal: 10.3"
     }
   },
-  "last_updated": "2026-12-14T14:45:39.426962",
+  "last_updated": "2026-12-15T19:46:54.680318",
   "indicators_available": [
     "term_spread",
     "credit_spread",
@@ -35,17 +35,17 @@
     "momentum"
   ],
   "composite_score": {
-    "score": 33.3,
-    "label": "Moderate",
-    "level": "moderate",
-    "color": "#86efac",
-    "action": "\u4fdd\u6301\u5173\u6ce8",
+    "score": 59.4,
+    "label": "Elevated",
+    "level": "elevated",
+    "color": "#fbbf24",
+    "action": "\u5ba1\u89c6\u4ed3\u4f4d\uff0c\u51c6\u5907\u9632\u5fa1",
     "components": {
-      "vix": 57.7,
-      "absorption_ratio": 28.5,
-      "turbulence": 6.1,
-      "breadth": 41.0
+      "vix": 64.9,
+      "absorption_ratio": 28.3,
+      "turbulence": 16.2,
+      "breadth": 86.0
     },
-    "date": "2026-12-14"
+    "date": "2026-12-15"
   }
 }
