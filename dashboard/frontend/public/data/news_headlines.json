@@ -1,26 +1,96 @@
 {
-  "fetched_at": "2026-12-16T11:54:19.815599+00:00",
+  "fetched_at": "2026-12-17T06:26:00.374512+00:00",
   "headlines": [
     {
-      "title": "Gold falls on firm dollar as sticky inflation keeps interest rates in focus",
-      "source": "Reuters",
-      "published": "2026-12-16T10:23:13+00:00",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNU2ppajdSUU5uUWVjcVFwNUp4M0p6XzEzQU9QRmFkSzlfajZxY3dNOWg4Rmxlbzl4YXNsZlZaT2RLTkRLLVFIaEt0OGR3LWRxVTRTS0U5TVdTenZPdF9oZ1d5VHhFS0pOWk15S08yMEdGd3NCMHo3NGhFUlFYak9veVdkSQ?oc=5",
-      "description": "Gold falls on firm dollar as sticky inflation keeps interest rates in focus &nbsp;&nbsp; Reuters"
+      "title": "Japan interest rates could climb above 2% next year, economists say",
+      "source": "FT",
+      "published": "2026-12-17T03:51:22+00:00",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOVHdyclNfNzRGVjNyWVJ0QnBvM0JSanVUWENPSUN5dnpVblRTdGVfcDEwVmhHQVJyTmdRYUZDYk9DeXdsdXBfQzE2NDZvMHFBVG83LU9fUElFejdxUWpXODlrRkJYLWxSVlEzeTZDcTBoaGhYZ25FNUJnZFVsa3N6aXNCU1A?oc=5",
+      "description": "Japan interest rates could climb above 2% next year, economists say &nbsp;&nbsp; Financial Times"
     },
     {
-      "title": "Dollar scales fresh highs on Fed rate hike bets; Swedish crown slides",
+      "title": "Stocks rally ahead on cues from Wall Street, central banks loom",
       "source": "Reuters",
-      "published": "2026-12-16T09:37:05+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOc0QtWUEzQjI4WHdwRTVKTjliQjVQTktKeTdCbEZmeFlOY3JuVHZGcm56X2ptaThqX08tb2VRRVpjUlVHSEJuSnM4dlV5Q1Brc3ExRUFBRVZ4NGVEQ1JZM2dKNnpQUjdHYWVzWVhSaWxpaGFJNmZUMkhLQjhBTFF6cTlpY0xxNU14OGgxRHVSdDg3alN2a1o3N1ZyZU85ZWJvWlRr?oc=5",
-      "description": "Dollar scales fresh highs on Fed rate hike bets; Swedish crown slides &nbsp;&nbsp; Reuters"
+      "published": "2026-12-17T01:57:11+00:00",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9oZkpad2NhVl9Jc3cwMjZMWW9VWmpiUXF6a1BnQWs3bUFpMW9aTUJvejZ4Q3JWQkZDZDVVRWg0WGNVSzcyRXZsWEVrSTRCaGhfOU1BekwzX3JqODBPc1BEdW9pUS1JUjl6bzc5QkdVRnMtNmN3N0FQby0yQQ?oc=5",
+      "description": "Stocks rally ahead on cues from Wall Street, central banks loom &nbsp;&nbsp; Reuters"
     },
     {
-      "title": "World stocks wobble as Santa rally hopes fade",
+      "title": "US stocks rally, powered by tech shares",
       "source": "Reuters",
-      "published": "2026-12-16T09:25:52+00:00",
+      "published": "2026-12-17T00:14:49+00:00",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObWJZSE1KUmZuVF9nclFsaDZkZHFESThiVjg5VXBseHIyVmVSTlFUd1ZSRHZ1V0RZaTYzRzFyYldxMEJiX1NjZE9RRXk3SFY3YmE4MUwtSGZfdVk5TmYxaG1qQ0VFNEJ4Y3FjMDlNNnRGNExFT1pFQWRqYkR1dGJZVVBMUl9ja3NyOVBvTy1IYVUzdVlFLVd0aA?oc=5",
+      "description": "US stocks rally, powered by tech shares &nbsp;&nbsp; Reuters"
+    },
+    {
+      "title": "US stocks jump with tech; US yields, dollar also rise",
+      "source": "Reuters",
+      "published": "2026-12-16T22:53:11+00:00",
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPT09tQVZVeklabWNOaDlDUlYtU0plWW1CWGtYbnoxc1pGY0RvQVNKZElYbVRlVDNMN242V0czdGJ0WENvQWhQeDVDeExuSHMtZ3BKMHBhRF9QdTg4WGoyekdHTUgwM3ZDb3JCWTVOMUFoemxzdDFVMWtkS0xwM01NcFVZTQ?oc=5",
-      "description": "World stocks wobble as Santa rally hopes fade &nbsp;&nbsp; Reuters"
+      "description": "US stocks jump with tech; US yields, dollar also rise &nbsp;&nbsp; Reuters"
+    },
+    {
+      "title": "COMMENTARY: Trading Day: Stocks bounce back, dollar surges",
+      "source": "Reuters",
+      "published": "2026-12-16T22:05:07+00:00",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQVG1hMGRFbHpFYTFvQndYZmlmMUNKZTZsancyaFhWNEM5QVN5elN1RlR5Vlk3MmNER05MdEFXN3NJOUNobWF1dDRyMHp4UW9xT2F4dmlzbVdLLWdyTDdvR0d1U1FjOHliQTV2aDRzd0pYZG9ieUZHdmc3akVfaHRSbks3Ulpma3ZhejRMejlQWWNtdGFsczdrNUJlS3loaWdMY2ZoQXpB?oc=5",
+      "description": "COMMENTARY: Trading Day: Stocks bounce back, dollar surges &nbsp;&nbsp; Reuters"
+    },
+    {
+      "title": "Thank you for playing the markets",
+      "source": "FT",
+      "published": "2026-12-16T18:35:02+00:00",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBkY2pIWGhrYVdkdEtqalVpN2xpaXc5aE90TXRWb0lNMjdKUVZtemp6TUVCZjVmZE9BdlRsNVVQcnJNRjBiSGs2NWRDUDhQUlB0Ui1taFYzNjhpTVRhTDR1R1UwT0ViM1paZXdxaVhIU0c?oc=5",
+      "description": "Thank you for playing the markets &nbsp;&nbsp; Financial Times"
+    },
+    {
+      "title": "Emerging markets lose their shine as Fed tests two-year rally",
+      "source": "Reuters",
+      "published": "2026-12-16T17:55:39+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQLThSTzBmNUJQSEV1SDhyRHU5VHR6MkR2ZEtLOXdMVHJybGJLX3ZxMm9mdzJCQ3lSeDRZMFl6S0RZSUdCOWFWVjNpbE9yaF9FTU9QMFp4VzZUcGxmRW94NV9MMDJJUlpmdng4UFhEV19ETUx2WTRNb3ZXcDJCRnFsR2pVbkszS2FJUF9sWHNYWU5JUU1NWjlFQmpRakxCNmhCZFAzakVYYS1KNVR5VW1rV2ZxSQ?oc=5",
+      "description": "Emerging markets lose their shine as Fed tests two-year rally &nbsp;&nbsp; Reuters"
+    },
+    {
+      "title": "Donald Trump’s tawdry G20 summit",
+      "source": "FT",
+      "published": "2026-12-16T17:44:12+00:00",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPRlo4amROeUc0RmpiSVJNVm9XT1Byb3FNdFM4WmNPanpyTkRrb09yWU1ZdDkwcTBiakxwZzNMdE5qc1V2ZTQtMDBtVGRVYWtiemZIRHc2WWgwTGQteFV6dE9ycWw0SkkwOE11SkhyY25JYmhaSTVKQmJmV2pIQXhmalZjUEo?oc=5",
+      "description": "Donald Trump’s tawdry G20 summit &nbsp;&nbsp; Financial Times"
+    },
+    {
+      "title": "Top Federal Reserve official warns of threat to financial stability from AI boom",
+      "source": "FT",
+      "published": "2026-12-16T16:29:09+00:00",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNNDVFdEllVHljdS11YnZlb2lLSXg1RXhxRXZNV2RjeXFXWnJkeVFsemJWSUtfVGVvdDhjVXVkdm5pVzE1VmRsdkx3b3lpWl9WN1BMcG11VHY5NHF6NWQtT2ttdWNkMTNyQjVmRHQwbndnMURiZnBKN0FkY0ZEYmhyNl8yQVE?oc=5",
+      "description": "Top Federal Reserve official warns of threat to financial stability from AI boom &nbsp;&nbsp; Financial Times"
+    },
+    {
+      "title": "COMMENTARY: Fed rate cuts in 2027 may be extremely under-priced",
+      "source": "Reuters",
+      "published": "2026-12-16T14:49:12+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQaGwwa2h2c29pNjVaQlM0ZzJQZGZDR1dIUVpsZ0JCMS1BTktaalEtekxqdG01TUdfWjVJOFg5bHpKamxQSVpFZGJzWGFnTGRVX0tQVDFQN3NXbGxQUkZYS0ZNQU5sTnQ5bGVUVFI4empxQjNacl9pX2g0SEc1S25Bd3p3RVR5UUFzVjhLMHdiOHVxLUVYTW9QeHY4ZFU4d2xXWjZTZlZKOGMtaE1wZDRQMEx3dV83bkcx?oc=5",
+      "description": "COMMENTARY: Fed rate cuts in 2027 may be extremely under-priced &nbsp;&nbsp; Reuters"
+    },
+    {
+      "title": "Bowman, Cross Currents in the U.S. Economy and Outlook for Monetary Policy",
+      "source": "Fed Speech",
+      "published": "2026-12-16T14:00:00+00:00",
+      "url": "https://www.federalreserve.gov/newsevents/speech/bowman20261216a.htm",
+      "description": "Speech At &quot;Balancing Innovation with Ideals and Integrity: Evolution and Revolution with Lessons from Legacies&quot; Yale CEO Summit hosted by the Chief Executive Leadership Institute, Yale School of Management, New York, New York"
+    },
+    {
+      "title": "Corporate America to boost prices sharply again in 2027",
+      "source": "FT",
+      "published": "2026-12-16T12:30:09+00:00",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxORy1sMG5aQm1RQVhhelBZdGIzejF4RVQ1NHBWbm0xbHJTczNiZ0U5eWJIQnhOeVpwSHhhSU41dW9BQ2ZOYWp6NWZXZDdPdWRiOXBpa2tBTjJDdzc1b1U1VGtfeEhGM21aamFDLXltb0xaNXlUTmRweXE4d25BQ3VMWVNwSUI?oc=5",
+      "description": "Corporate America to boost prices sharply again in 2027 &nbsp;&nbsp; Financial Times"
+    },
+    {
+      "title": "Indonesia raises interest rates for fifth time this year",
+      "source": "FT",
+      "published": "2026-12-16T09:51:35+00:00",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOclRZMmJvTktUUkpmSHEzRWFtZ3Rzb0JnMTVzbXNraTlDYUkwaWZIX29Vc3pZWW5PbVk2Q0w2Xy16Z3N5WERiNldRSHVhUFg4TFVkOXZtZHFZY2dNcjNhT2c0TFQxZGh0WklMWG0yeVN6U2tGeDBfN0pTMlh2a0RUejRHeXo?oc=5",
+      "description": "Indonesia raises interest rates for fifth time this year &nbsp;&nbsp; Financial Times"
     },
     {
       "title": "European shares slip as defence stocks drag; eyes on ECB rate decision, key data",
@@ -30,11 +100,11 @@
       "description": "European shares slip as defence stocks drag; eyes on ECB rate decision, key data &nbsp;&nbsp; Reuters"
     },
     {
-      "title": "Inflation unexpectedly held steady at 3.6% in November",
+      "title": "Pound sinks after inflation data casts doubt on extent of rate rises",
       "source": "FT",
-      "published": "2026-12-16T08:25:59+00:00",
+      "published": "2026-12-16T07:01:13+00:00",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQMDg5QkRKTUg0TUw1Smo4SGV5Z24tX3JNcVpzdnJLZURMNGtCS0hSYUxiSEFTMVduTjdoQ3hkRHVNVXJMbmJHelNuRC1WLVpmaHVyRWU0MWZlaWxzVDBISnNZQm55Z2NGR0ZEOW9leWhNZjI4Qmc3Z3U4OVM4ZzV6VFJ5Si0?oc=5",
-      "description": "Inflation unexpectedly held steady at 3.6% in November &nbsp;&nbsp; Financial Times"
+      "description": "Pound sinks after inflation data casts doubt on extent of rate rises &nbsp;&nbsp; Financial Times"
     },
     {
       "title": "Investors hunt for bonds poised to benefit from 2027 rate cuts",
@@ -44,81 +114,11 @@
       "description": "Investors hunt for bonds poised to benefit from 2027 rate cuts &nbsp;&nbsp; Financial Times"
     },
     {
-      "title": "Goldman Sachs shifts Fed rate hike forecast to January after Williams' remarks",
+      "title": "Gold dips to two-week low as dollar, yields rise; Fed hike concerns loom",
       "source": "Reuters",
-      "published": "2026-12-16T04:54:28+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQeURPNUxiNVk5YlRyY3BjWFc1eXdCektHcERlOXZpUnhxa3piWm00VFRjcHZEd09JRXNUdkhNdUdtWXlQTk5VZWtZUmt2WlFrS2hKY3dVMTR0XzB0OVc5ZnRJaU1na2twSnVWZGg1VXNSN2RwclotQldmWEhkLWUwZUFhLUNZeGV3SHZxRm5qbDdwNy12YXhUX2d2Sy1wd2ZwSmw3eG1NMkFSOExNYlA1a1RXajZUaVlmZ3lZ?oc=5",
-      "description": "Goldman Sachs shifts Fed rate hike forecast to January after Williams' remarks &nbsp;&nbsp; Reuters"
-    },
-    {
-      "title": "Oracle jumps but US stocks close down as energy shares weigh",
-      "source": "Reuters",
-      "published": "2026-12-16T00:55:21+00:00",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQT3A3Tl9NbTNHdExmQUhVQ1pIOUdqbFJtZFpPcjQydnBYTlpVdkktaHFiZE5DOV9SRGE3RXhtZUN2OHNnMjlYeThDZVJieUEzTXBmWkFPUm81WFFBQ0QyUlhlODZFQ0x3QVVWZDJQNmVhRTI4Mzk1LUd3RlZwRmw0eFZ5NENHUjZhdlBWWV8xMS1VWm5LWWd5MWYtZl9fZzlJTUZxNFN3?oc=5",
-      "description": "Oracle jumps but US stocks close down as energy shares weigh &nbsp;&nbsp; Reuters"
-    },
-    {
-      "title": "Asia’s capex supercycle lives on",
-      "source": "FT",
-      "published": "2026-12-16T00:01:03+00:00",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNTUkzMjI4Q0pPdmtFZmR0VjFGRlpya3JMaDRhU2RoenJJcndELXRZSUpPc2ZQMDd0YkJmNjNkNVJ0YmxCR0ppTEdNa3AteE5TM1hNd1k3dFBTSDV4X1JMbW96UmpBN3Y3LVQ3SzM5TEp1QW9DR0UwaWc0Wm1lZncwaE14Q3c?oc=5",
-      "description": "Asia’s capex supercycle lives on &nbsp;&nbsp; Financial Times"
-    },
-    {
-      "title": "Fed's Williams says 'some further' policy tightening likely in 2027",
-      "source": "Reuters",
-      "published": "2026-12-15T21:02:08+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxORlA4MENFb1liVlhCNmgtLXZ3VUxBNDhoVG9tWHl2MnFFQ1JlQ3lfeUlxMjVNTjE1UGRock9Wd1J0ZF9HZEJoQW5RWm80eUZVa3h4amhNX1d3RlhUU0ZCMFlfM181XzFqZjRWRmZZdVBZVWxUbWtjeFlucjJTN3ltdXVkbmlKREpmS2I1dEFuc19yd2FEQThHbXFHdFBiMERyOVE3RXNMcUtva0Z2T2xVcER0UQ?oc=5",
-      "description": "Fed's Williams says 'some further' policy tightening likely in 2027 &nbsp;&nbsp; Reuters"
-    },
-    {
-      "title": "Federal Reserve independence triumphs over Donald Trump",
-      "source": "FT",
-      "published": "2026-12-15T12:30:08+00:00",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOUC1oVE9XaE9YRUJnNjV6dlJYc2FEeWV2bmNYNWE1ZWhGeHhsZmlubEYzaDBWMEpING82Z3VUS1gwZmt0OWFOdnBvODEtMlotMU8tRHpRWXJNdE91VERXYUFiaHQtWElhNnpDRnJkb2FQRzRXalNjU1hXUWFPUGplamlQMUk?oc=5",
-      "description": "Federal Reserve independence triumphs over Donald Trump &nbsp;&nbsp; Financial Times"
-    },
-    {
-      "title": "Bowman, Introductory Remarks",
-      "source": "Fed Speech",
-      "published": "2026-12-15T12:00:00+00:00",
-      "url": "https://www.federalreserve.gov/newsevents/speech/bowman20261215a.htm",
-      "description": "Speech At the Financial Stability Board Virtual Outreach Event on the Consultation Report for Regulatory and Supervisory Modernisation (via pre-recorded video)"
-    },
-    {
-      "title": "US bank stocks slide as high rates and cyber risks threaten ‘Goldilocks’ era",
-      "source": "FT",
-      "published": "2026-12-15T11:00:07+00:00",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZEprWnBpQzU5aThVUDkyVVc0U0RJejBXNjl5ajVwcjdNWEU0UlU2QnU3NVFvbjRRWlFCbWJLZGV6S0lnS3JraW9wc3NxOVVqcER6MUxJWUtsQVdNdl9zdG53R21TWjlDWW1idmU2UnFwaDBjQ1JHYk8xRWtvQVFGdllSOHU?oc=5",
-      "description": "US bank stocks slide as high rates and cyber risks threaten ‘Goldilocks’ era &nbsp;&nbsp; Financial Times"
-    },
-    {
-      "title": "UK wage growth fails to keep up with inflation for the first time since 2023",
-      "source": "FT",
-      "published": "2026-12-15T10:10:46+00:00",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPeWpHYno3U2ZsZWRZaTNwOGhlbkw2bmcyU3pJaWtPRkFuRG9iQ0JUQ0FqQlEyTDFHZzQ4WWpES2pKRkRRY1NpMXBQX21nanN6R3Y3SkdLdFZ0MGpLTFJiaVV6MnFxTDl1dnQzajdySGVrUjl0TU9ldDNHR1RRLVl2MWpfcVE?oc=5",
-      "description": "UK wage growth fails to keep up with inflation for the first time since 2023 &nbsp;&nbsp; Financial Times"
-    },
-    {
-      "title": "Australian central bank sells almost half its gold reserves",
-      "source": "FT",
-      "published": "2026-12-15T08:37:02+00:00",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOakxmUzJzQlgyUUNnekZZTGg5bEtXdXFncEpxLTJZR3dJUmpPcGRQX2VXUzhKWFZYN19fVkxSU3BhS2lvaU5yZmpkU2tocGUtLS1tUkc2S2k4UE5qQzlZQkwwaFRsRTFjVHRidlhzRGlzdTQ1N19hRnk4c2poYlZUUGg3cE0?oc=5",
-      "description": "Australian central bank sells almost half its gold reserves &nbsp;&nbsp; Financial Times"
-    },
-    {
-      "title": "Chinese borrowing costs sink to record lows as investors bet on deflation",
-      "source": "FT",
-      "published": "2026-12-15T05:01:03+00:00",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPMG56b0NiSUZtTjFtRmRxaW1ta3VuN2tkZUxPTWxSOTZiaUtScldtZjR3c19ReEZURjQtQkRFR2d6cFVDc3QyNzBCNEV2Qk1JZnlJQ2xGTTNsTnlnM0ZXX0szYnFXcGR6SHRMTUx1X2NjU0VjSG1SU2F6VkYxVEs4RmZEN1U?oc=5",
-      "description": "Chinese borrowing costs sink to record lows as investors bet on deflation &nbsp;&nbsp; Financial Times"
-    },
-    {
-      "title": "Stocks fall with energy shares, US Treasury yields dip",
-      "source": "Reuters",
-      "published": "2026-12-15T02:00:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQWnVEZ2YwcUxkRXYyYks4U09MWFNxMnhObWtHSk9rNUtlLU5lbjFJRVdYSTcyMkpOOG1pX1hFYXlHekhNeXZFQ3UxMG80akNFRWFSMTNTZ3AtdDhLNUpBaVFMZF8xM1h3dGxsQi04aE1SU0ozQjhlT1hyRzlGcGN1UnlRSQ?oc=5",
-      "description": "Stocks fall with energy shares, US Treasury yields dip &nbsp;&nbsp; Reuters"
+      "published": "2026-12-16T02:10:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNU2ppajdSUU5uUWVjcVFwNUp4M0p6XzEzQU9QRmFkSzlfajZxY3dNOWg4Rmxlbzl4YXNsZlZaT2RLTkRLLVFIaEt0OGR3LWRxVTRTS0U5TVdTenZPdF9oZ1d5VHhFS0pOWk15S08yMEdGd3NCMHo3NGhFUlFYak9veVdkSQ?oc=5",
+      "description": "Gold dips to two-week low as dollar, yields rise; Fed hike concerns loom &nbsp;&nbsp; Reuters"
     }
   ]
 }

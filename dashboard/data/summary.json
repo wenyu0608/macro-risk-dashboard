@@ -2,7 +2,7 @@
   "alerts": {
     "term_spread": {
       "level": "warning",
-      "message": "Yield curve nearly flat: 0.17%"
+      "message": "Yield curve nearly flat: 0.19%"
     },
     "credit_spread": {
       "level": "ok",
@@ -10,18 +10,18 @@
     },
     "vix": {
       "level": "warning",
-      "message": "VIX elevated: 24.5"
+      "message": "VIX elevated: 23.8"
     },
     "absorption_ratio": {
       "level": "danger",
-      "message": "AR=0.922\uff0c\u504f\u79bb\u5747\u503c 2.6 \u4e2a\u6807\u51c6\u5dee\uff0c\u5e02\u573a\u9ad8\u5ea6\u8026\u5408"
+      "message": "AR=0.920\uff0c\u504f\u79bb\u5747\u503c 2.5 \u4e2a\u6807\u51c6\u5dee\uff0c\u5e02\u573a\u9ad8\u5ea6\u8026\u5408"
     },
     "turbulence": {
       "level": "ok",
-      "message": "Normal: 12.3"
+      "message": "Normal: 7.7"
     }
   },
-  "last_updated": "2026-12-16T11:53:54.441776",
+  "last_updated": "2026-12-17T06:25:34.673127",
   "indicators_available": [
     "term_spread",
     "credit_spread",
@@ -35,19 +35,18 @@
     "momentum"
   ],
   "composite_score": {
-    "score": 37.5,
-    "label": "Moderate",
-    "level": "moderate",
-    "color": "#86efac",
-    "action": "\u4fdd\u6301\u5173\u6ce8",
+    "score": 57.2,
+    "label": "Elevated",
+    "level": "elevated",
+    "color": "#fbbf24",
+    "action": "\u5ba1\u89c6\u4ed3\u4f4d\uff0c\u51c6\u5907\u9632\u5fa1",
     "components": {
-      "term_spread": 54.5,
-      "credit_spread": 3.1,
-      "vix": 65.8,
-      "absorption_ratio": 28.5,
-      "turbulence": 21.4,
-      "breadth": 74.9
+      "term_spread": 50.7,
+      "vix": 60.9,
+      "absorption_ratio": 27.3,
+      "turbulence": 11.6,
+      "breadth": 86.0
     },
-    "date": "2026-12-14"
+    "date": "2026-12-16"
   }
 }
