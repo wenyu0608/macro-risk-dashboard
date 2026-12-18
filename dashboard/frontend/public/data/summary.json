@@ -2,7 +2,7 @@
   "alerts": {
     "term_spread": {
       "level": "warning",
-      "message": "Yield curve nearly flat: 0.19%"
+      "message": "Yield curve nearly flat: 0.18%"
     },
     "credit_spread": {
       "level": "ok",
@@ -10,7 +10,7 @@
     },
     "vix": {
       "level": "warning",
-      "message": "VIX elevated: 23.8"
+      "message": "VIX elevated: 20.4"
     },
     "absorption_ratio": {
       "level": "danger",
@@ -21,7 +21,7 @@
       "message": "Normal: 7.7"
     }
   },
-  "last_updated": "2026-12-17T06:25:34.673127",
+  "last_updated": "2026-12-18T05:48:04.310996",
   "indicators_available": [
     "term_spread",
     "credit_spread",
@@ -35,13 +35,14 @@
     "momentum"
   ],
   "composite_score": {
-    "score": 57.2,
-    "label": "Elevated",
-    "level": "elevated",
-    "color": "#fbbf24",
-    "action": "\u5ba1\u89c6\u4ed3\u4f4d\uff0c\u51c6\u5907\u9632\u5fa1",
+    "score": 36.3,
+    "label": "Moderate",
+    "level": "moderate",
+    "color": "#86efac",
+    "action": "\u4fdd\u6301\u5173\u6ce8",
     "components": {
       "term_spread": 50.7,
+      "credit_spread": 3.2,
       "vix": 60.9,
       "absorption_ratio": 27.3,
       "turbulence": 11.6,

@@ -1,12 +1,12 @@
 {
-  "timestamp": "2026-12-17T06:26:01.707467+00:00",
+  "timestamp": "2026-12-18T05:48:29.233233+00:00",
   "risk_score": 100,
   "risk_level": "critical",
-  "ml_probability": 0.95,
+  "ml_probability": 0.9422,
   "signal_basis": "共振放大",
   "themes": {
     "rates_fed": {
-      "summary": "利率/央行政策不确定性主题命中 8 条标题。新闻面偏风险偏好压制，对模型高概率形成共振。",
+      "summary": "利率/央行政策不确定性主题命中 6 条标题。新闻面偏风险偏好压制，对模型高概率形成共振。",
       "signal": "risk-off"
     },
     "geopolitics_energy": {
@@ -23,15 +23,15 @@
     }
   },
   "key_risks": [
-    "利率/央行政策不确定性（标题命中 8）",
+    "利率/央行政策不确定性（标题命中 6）",
     "科技/AI 叙事波动（标题命中 2）",
     "信用/银行体系压力（标题命中 1）",
     "地缘政治/能源冲击（标题命中 1）",
-    "ML 未来20日>5%回撤概率 95.0%",
+    "ML 未来20日>5%回撤概率 94.2%",
     "模型信号处于 elevated/high 区间，需提高仓位审视频率"
   ],
-  "news_analysis": "今日共纳入 17 条财经标题，主导主题为：利率/央行政策不确定性、科技/AI 叙事波动、信用/银行体系压力、地缘政治/能源冲击。代表性标题：Japan interest rates could climb above 2% next year, economists say；Stocks rally ahead on cues from Wall Street, central banks loom；US stocks rally, powered by tech shares。新闻面偏风险偏好压制，对模型高概率形成共振。",
+  "news_analysis": "今日共纳入 16 条财经标题，主导主题为：利率/央行政策不确定性、科技/AI 叙事波动、信用/银行体系压力、地缘政治/能源冲击。代表性标题：Gold set for second weekly fall as Fed rate concerns loom；Asian stocks rise after US tech rally, yen steady as BOJ hikes；Bank of Japan raises rates to 31-year high。新闻面偏风险偏好压制，对模型高概率形成共振。",
   "recommendation": "建议降低新增风险暴露、检查对冲覆盖与杠杆；对高 beta 与流动性较差资产提高减仓优先级，并跟踪利率决议/地缘进展的日内冲击。",
-  "reasoning": "[anthropic 调用失败，已回退 local] 400 This organization has been disabled. An organization admin can appeal at https://console.anthropic.com/appeal (Reference: TS-01a233ee-4ab6-72f9-92a4-2ada0f5f4ea4) (error_code: organization_on_hold, request_id: req_011Ci6pbyQkbjqjjv5Dr9EMv, path: /v1/messages, type: invalid_request_error)\n\n{\n  \"error_code\": \"organization_on_hold\",\n  \"appeal_url\": \"https://console.anthropic.com/appeal\"\n}\n本地规则引擎：score = ML×100 (95.0) + 新闻主题调整 (+18.0) → 100。主题命中：利率/央行政策不确定性、科技/AI 叙事波动、信用/银行体系压力、地缘政治/能源冲击；缓和词命中 2。provider=local（无需 API）。",
+  "reasoning": "[anthropic 调用失败，已回退 local] 400 This organization has been disabled. An organization admin can appeal at https://console.anthropic.com/appeal (Reference: TS-01a233ee-4ab6-72f9-92a4-2ada0f5f4ea4) (error_code: organization_on_hold, request_id: req_011Ci8fYrB4GWLCevvFDChz6, path: /v1/messages, type: invalid_request_error)\n\n{\n  \"error_code\": \"organization_on_hold\",\n  \"appeal_url\": \"https://console.anthropic.com/appeal\"\n}\n本地规则引擎：score = ML×100 (94.2) + 新闻主题调整 (+18.0) → 100。主题命中：利率/央行政策不确定性、科技/AI 叙事波动、信用/银行体系压力、地缘政治/能源冲击；缓和词命中 2。provider=local（无需 API）。",
   "provider": "local(fallback_from_anthropic)"
 }
