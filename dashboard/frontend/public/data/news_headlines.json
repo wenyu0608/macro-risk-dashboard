@@ -1,12 +1,89 @@
 {
-  "fetched_at": "2026-12-23T06:25:59.085174+00:00",
+  "fetched_at": "2026-12-24T06:36:04.346302+00:00",
   "headlines": [
     {
-      "title": "Gold muted as markets await US inflation data",
+      "title": "US, China trade truce lends Christmas lift to stocks",
       "source": "Reuters",
-      "published": "2026-12-23T06:05:55+00:00",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNRmJDVjB4WW5VUUtfX3ZFTE1mak9NTGg3YnRiTzNZMXBxRHNVM0diRURfQWJXZnYwVE9oU0MxSHNUZlptaHNFcmtKRFRKXzI5RURWMzNxRGtIQnhyemUxV0hkbFA3Ymk5ZlVDb09IRUpDSGFkM19GQS13dWdoSS1ZYmhnbGxiQ1NkODJfSzBBUmVoRmhSWXhiUWdKdUNpZw?oc=5",
-      "description": "Gold muted as markets await US inflation data &nbsp;&nbsp; Reuters"
+      "published": "2026-12-24T04:48:52+00:00",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNSTV0bERUNHV5QVIxUUswY01oa2dLVGxHSlVUUHR5VXgzRGZLRTJhbERqM0tCSVJrWjVTY2ZnWXRJZW10UUlyVW1DY1M3M0ZwcmpfNWFZUGlvNU0yMVpTeDV1YmVtQWFCODYyd3pEN2dTdHFVVE13UzZHZi10QTlTaU9rYw?oc=5",
+      "description": "US, China trade truce lends Christmas lift to stocks &nbsp;&nbsp; Reuters"
+    },
+    {
+      "title": "Wall St ends higher on Nvidia but trade choppy as inflation data spurs caution",
+      "source": "Reuters",
+      "published": "2026-12-24T00:33:24+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRkh3N2FNMUlBWm9nSTJVYlRjeUpiUGlZYm9BZ1ozVXhkMFFzRU02VFVzejBEYlBkMW40dFl4WUxvUEd4N25WVUttTGUzbE9nY0lLZkZPMFFqSWl4cVhWcVZHd1l4QW1scnNYREZJWkZmSUNocVkyeThEbUVEYmR4MEwwZVEwMGdyS2w4WTVuRTZkSmNsS1VWeVpOSWlNRWk0a3ZUMXRyRzlwVEE?oc=5",
+      "description": "Wall St ends higher on Nvidia but trade choppy as inflation data spurs caution &nbsp;&nbsp; Reuters"
+    },
+    {
+      "title": "Sticky US inflation keeps Fed on track for 2027 rate hikes",
+      "source": "Reuters",
+      "published": "2026-12-23T22:00:38+00:00",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNVDRRWHVwVV9YWWJHc1FpQ0JiMWx2M1hSS2xIbkc5dVdqaDYzeGc4XzRMUVozMTBpZWdGc0E3TWVCdEtzSkpNZ3VDNTJBandZZzNPOC0zanc5MVNkc3VGZFI0aTdELU9TVTNreE5vVUY0MUZzWnNIMjI1SHRFcEwtdEc1a0FZYjVnb05RMnhaS3g3R2c5?oc=5",
+      "description": "Sticky US inflation keeps Fed on track for 2027 rate hikes &nbsp;&nbsp; Reuters"
+    },
+    {
+      "title": "Wall Street gains, oil dips after US inflation report",
+      "source": "Reuters",
+      "published": "2026-12-23T21:43:38+00:00",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZkVpNUNmLWpGYWNOQzdMQ29vOHptMjRhZ011bTZkc0pjbVVCaENwTTV2X1cybC1xSFc3SDRXMS1SZGVCc2s0V0xzLVBzd0Q3TzFHcnEzcElWdzBLclVRY1dCd1VVSy1RQkVPTUZRc1c2N045OHdFV1pIWE5pRjZlNVlMbw?oc=5",
+      "description": "Wall Street gains, oil dips after US inflation report &nbsp;&nbsp; Reuters"
+    },
+    {
+      "title": "US and China agree 6-month extension to trade truce",
+      "source": "FT",
+      "published": "2026-12-23T21:04:43+00:00",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZUNrTVNfbVBTRzk4dE9ueEFmMnhMQS1IdERYbmJfUWFjOWIzeV9qbG9Rak5LV244VktQUnVpY2lJOGU1TG43TzU2YUhOUWlReWYyN2U0RTgySjZrX1NySjVIZEFzS1VkdHowSjVXeXNTVmVwZ0F1SlNoSms5TklwX2ZrZGY?oc=5",
+      "description": "US and China agree 6-month extension to trade truce &nbsp;&nbsp; Financial Times"
+    },
+    {
+      "title": "Investors backed by powerful UAE royal divest from Trump crypto firm",
+      "source": "FT",
+      "published": "2026-12-23T19:28:30+00:00",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNRGtzTXQyNEtWeXFqZlkzVDNsdkNlMmo1YjJyQUFIM1VVcTRLS2llTG9kQ2tNSFVWaHozME94U2FTM3V6ZngwOTkwcFBVSkRWZGdGWXViTUlTUTBKbEIwY0tNX0RwYTRva0tpX2RXdGwtY3ZKZF9fbHlHR2RsSkpiYjhjNHQ?oc=5",
+      "description": "Investors backed by powerful UAE royal divest from Trump crypto firm &nbsp;&nbsp; Financial Times"
+    },
+    {
+      "title": "US new home sales fall to four-year low",
+      "source": "FT",
+      "published": "2026-12-23T17:53:36+00:00",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQdFdCR0hTUU4taEw4ZVBlamhONXFJV3NZZDVPUlFld1VmLTZ3cHlRNGhEZHZNYVl2b1pyQVRRbXlQbUFjc0hVeGZkQUg4SUxWTHVIUXBWTWp3YXRGRFQ5MnlLVGtQM2hJQXBCcF9JR1BKYS02b0FZbUNzbEMwcTdRUkp6M0M?oc=5",
+      "description": "US new home sales fall to four-year low &nbsp;&nbsp; Financial Times"
+    },
+    {
+      "title": "In tomorrow’s markets, what will abide?",
+      "source": "FT",
+      "published": "2026-12-23T14:34:42+00:00",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPQlNXeWVudGZlMzNDMTJGM04xWlExeWhSY29SeHltYkRCMHpnMXFJYzZ1R2FqRk1vaEFOX1hpNlRDN051Z3JZMzY4R1YtYkVDMXFkNmZRSnVmZjdLWXpzaHBrY2RUalRzakg2TExkVHItN1RFNGJjYWF5UElTYmhMbkQtLWM?oc=5",
+      "description": "In tomorrow’s markets, what will abide? &nbsp;&nbsp; Financial Times"
+    },
+    {
+      "title": "US-Iran war triggers profound shift in energy markets, IEA chief tells FT",
+      "source": "Reuters",
+      "published": "2026-12-23T13:29:52+00:00",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQLUxfckhMUmFiMDFVNmNaN05OWXdiWmlCSGdLQW0zT19kQjJwckNuNFo3YjFocTMwc3JwTFRpaEgwZm9heU9QUm41b0pzY3VUNUVlUTlISU5MTXN4YkNheDVfQTFIWjk4QlVRMHpGWWRsSVQyYk1HS3ZpMEY2VGxOQ1d3eURScW50YS1pMWNBekFob05qUVVFZDlnaWk2ZHJGVGdqN0d1QjlLcjFsREdPSHdNLUhfbXVVeGdEQTFB?oc=5",
+      "description": "US-Iran war triggers profound shift in energy markets, IEA chief tells FT &nbsp;&nbsp; Reuters"
+    },
+    {
+      "title": "Oil prices to fall in 2027 as Middle East exports return, Wall Street banks forecast",
+      "source": "FT",
+      "published": "2026-12-23T12:00:07+00:00",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOVVpBVXItdUZYNFA4X2dCVUZGM0ZIX1I1WndhLTdwWEgxTGpXU1FCSVlTRExLcF9ycndaOUxLTkdpUjJKRHNOSF9ZZGtaUUc0YURkYjA5Y3lyM2FiR0FZOUlSU2xnYUd4ektxLUxSZEhjeklZY2VTM2NZN2hVWnRuLU1vbDQ?oc=5",
+      "description": "Oil prices to fall in 2027 as Middle East exports return, Wall Street banks forecast &nbsp;&nbsp; Financial Times"
+    },
+    {
+      "title": "PODCAST: Markets brace for French election showdown",
+      "source": "Reuters",
+      "published": "2026-12-23T10:41:17+00:00",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPWGxzRUJnQmxMVjBhaC13c0tuOGYyMEREa05EVjY1S3MtblF1aElWTFBINWdXN1FSU1Brb2hQRF9fV0c2VVpCY2VGRGtsOTdWTkpGQXlZLUZjT0Y0anFDMkNUMEdVelBGZ29NVzVLQ1EwZ0xMQ0QxdXd3cTFVSmJJdVRsRjdkTnhXR2J6ZkItemUyRjNHSHczWWhlcnNFakdfWUhJcjV3?oc=5",
+      "description": "PODCAST: Markets brace for French election showdown &nbsp;&nbsp; Reuters"
+    },
+    {
+      "title": "Bank of England to raise rates in February and then pause in a central scenario",
+      "source": "FT",
+      "published": "2026-12-23T05:34:12+00:00",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1KdmtYdzV6dmtHZjVDTVZFQWdiZ0tCY09CdElpMWNXU0dUNHFkMldYWXBYaWotYTFudEVVdUNPNl9aTEhOTzJQNjNtbUE1c3cyR2otczlZRGpqWUF6cVFvX1Q0MWtEQXhxY2h1RWpmQk8?oc=5",
+      "description": "Bank of England to raise rates in February and then pause in a central scenario &nbsp;&nbsp; Financial Times"
     },
     {
       "title": "The stock market winners and losers of 2026",
@@ -16,102 +93,25 @@
       "description": "The stock market winners and losers of 2026 &nbsp;&nbsp; Financial Times"
     },
     {
-      "title": "Stocks stumble as sweeping US chip curbs rattle sentiment",
-      "source": "Reuters",
-      "published": "2026-12-23T03:53:33+00:00",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZkVpNUNmLWpGYWNOQzdMQ29vOHptMjRhZ011bTZkc0pjbVVCaENwTTV2X1cybC1xSFc3SDRXMS1SZGVCc2s0V0xzLVBzd0Q3TzFHcnEzcElWdzBLclVRY1dCd1VVSy1RQkVPTUZRc1c2N045OHdFV1pIWE5pRjZlNVlMbw?oc=5",
-      "description": "Stocks stumble as sweeping US chip curbs rattle sentiment &nbsp;&nbsp; Reuters"
-    },
-    {
-      "title": "IMF warns on Ukraine debt despite $1.6 billion funding as war drags on",
-      "source": "Reuters",
-      "published": "2026-12-23T00:45:49+00:00",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQcXpsMVctUmc1Y1JEVlJZUEJsdHR2VXc1a2NkdUI2WFJnRThCTF9WOWthOEs3RFZtRFJlZ2R6MDA1QW9QTklsYlFUVmhQRElWYmZVc1E5MVBubUJyMXNOTlMzQ1dSSjFHRW5hd1hmdHcxcGhNbVBKa2FUNzVaRnF0aWRJaFpEaXhPZHFfOVV5QjREQk5ORFJsZkhBdU9pY1hxbkU0TWkxcW01Y1B1VlpxQw?oc=5",
-      "description": "IMF warns on Ukraine debt despite $1.6 billion funding as war drags on &nbsp;&nbsp; Reuters"
-    },
-    {
-      "title": "Wall Street lower on AI worries, Middle East attacks push up oil prices",
-      "source": "Reuters",
-      "published": "2026-12-22T21:55:07+00:00",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPcVM3V3BVbUxUZ3VzVW1Pdm9lN2d1QTNScGdsVTFZajg0OHQ1R0lJWkJWTTNPZHptbGhkYXZnZzJXQjVmcVJsODNzRTVyUVpYNEZvUmotVk95VGI1dGxJUE52WWNwZ1NzbG1sM1hpQnNnMjl3amNMMnJ3VTQ2TXZrbXVjVQ?oc=5",
-      "description": "Wall Street lower on AI worries, Middle East attacks push up oil prices &nbsp;&nbsp; Reuters"
-    },
-    {
-      "title": "Canada diversifies trade in tariff-free sectors, while manufacturers struggle",
-      "source": "Reuters",
-      "published": "2026-12-22T21:17:32+00:00",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPQTRfNVVoSG5EMTRLYklMck5xM2JXVnJ4eS1OSFYwU2MybkNjQmctRXpxOXFJYktkMWs4Ykd3Y24tM2xXLW1fVVZId0hGc3o0dktBOVl4YndpVjhoalNZQ3d6SnpYN01Fby1LLXozdDljQ2Q4TjZTWElpbGVpTGM2VzRsY1VaY1UwWW83TUdQTm8zYlMwTk8za0pBUUNzZzhfV2pfMDh6NFl5akZWLWFwaFZxZ3I0R2VwUS1tUA?oc=5",
-      "description": "Canada diversifies trade in tariff-free sectors, while manufacturers struggle &nbsp;&nbsp; Reuters"
-    },
-    {
-      "title": "Gold hits more than three-week low as energy-driven inflation fears lift yields",
-      "source": "Reuters",
-      "published": "2026-12-22T19:42:37+00:00",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPaGZqSGY4T3pzcTlKdWZsbHE5S3hvY1ZHaWcxQzdBZUoyZVoyTC04aWVsUXk4cVNkeld1TklNWHdpenJpVTdfN0tmS3J2Unh0UEcwMXhBUTE1ZS04WnlBVTVkWkZSQndlSmc3eW4zOWFwZ3FVZy1mY2NYVkxXam9TRjRwTzJ1V01WZHR0Wk1mU1d1V3lWRXFDU2pGNFZjaXppMEZUX1dpUQ?oc=5",
-      "description": "Gold hits more than three-week low as energy-driven inflation fears lift yields &nbsp;&nbsp; Reuters"
-    },
-    {
-      "title": "A year of economic progress and pitfalls",
+      "title": "Energy supply shock from Iran war will cast ‘dark and long shadow’, warns IEA",
       "source": "FT",
-      "published": "2026-12-22T18:00:01+00:00",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOTDY2VkVLZ3lpdlc3MVBaa3J6VDYwT0xvblVvYmdPYlhSUnlXNWRDZkxtZUdkWXNtWVg5VnFqLWc2RUlxV3FNaDBJRTlqNFpPTmJRazNjajNIbEJGanN3WDJYY1JIOFBxd1JqTG5uU1dZSWdjRlpRYkN2RjJpY2lQRXc1ZDg?oc=5",
-      "description": "A year of economic progress and pitfalls &nbsp;&nbsp; Financial Times"
+      "published": "2026-12-23T05:00:59+00:00",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQM1dNMnJuMnRzZERvTHIxMGtfeEt6VHpnTkRjNmtmdTE3MnFJMGpmMXdoUGxFVW16RGNzTFBPeWd3M1dkWm44SFdENE95elJneDhPLWd6bDh0UlVmbUZFaFVTOTVNNGpYYWtLZVkxbXVVTTJGaHZETVNuWDBRV0dTYm96RGM?oc=5",
+      "description": "Energy supply shock from Iran war will cast ‘dark and long shadow’, warns IEA &nbsp;&nbsp; Financial Times"
     },
     {
-      "title": "European shares extend winning streak to four sessions as autos offset tech drag",
+      "title": "Gold near one-month low as US rate-hike bets persist despite soft inflation data",
       "source": "Reuters",
-      "published": "2026-12-22T17:56:58+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZktXeHZCSEpyT05XOFRRWjNJZm12OEktLTNOcFVXaVZMNmZWYzJHYVA3b3gwdzFtTEFDZ21WTFJuWHE3YjZZWTlWWWN5REVhR01famNYbWpENExUbVJCd3dXVnJOb0FTOFE4LWRrU0h1NF9GaFVTSFdTQk9vOXV6Z1dEUEYwYXNzQ21lWDFhQjg2RzRQb2ZEa1B2aTZOUzhQdmpucjc2eEFCQzlPNVZKa2dsRUw0aVhONEI4?oc=5",
-      "description": "European shares extend winning streak to four sessions as autos offset tech drag &nbsp;&nbsp; Reuters"
+      "published": "2026-12-23T02:20:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNRmJDVjB4WW5VUUtfX3ZFTE1mak9NTGg3YnRiTzNZMXBxRHNVM0diRURfQWJXZnYwVE9oU0MxSHNUZlptaHNFcmtKRFRKXzI5RURWMzNxRGtIQnhyemUxV0hkbFA3Ymk5ZlVDb09IRUpDSGFkM19GQS13dWdoSS1ZYmhnbGxiQ1NkODJfSzBBUmVoRmhSWXhiUWdKdUNpZw?oc=5",
+      "description": "Gold near one-month low as US rate-hike bets persist despite soft inflation data &nbsp;&nbsp; Reuters"
     },
     {
-      "title": "Federal Reserve to deliver more tightening in first half of 2027",
-      "source": "FT",
-      "published": "2026-12-22T16:30:01+00:00",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4yZURTT1hmbzFibEFDeGlGdjVhQ0x4cDhxV2JSYzlWM0dHSDFtc0p6Sl9aNG40QzE5N29QLVJocGdZaTZYRHA2UnBMREV2dXFESENzaWpMa0tVUHBVYTJJMy1hLXhhQUFXSzNIdE9vSGE?oc=5",
-      "description": "Federal Reserve to deliver more tightening in first half of 2027 &nbsp;&nbsp; Financial Times"
-    },
-    {
-      "title": "Euro set for biggest yearly drop in more than a decade",
-      "source": "FT",
-      "published": "2026-12-22T16:20:50+00:00",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQcm44RUVJaGJLbTUtOVpTaXJ3Y2Q2REdXdjdoRkNDajdJcUtLRnBYcXNxTEhwdmNxbHJ4OG5FcF8yYnFJcmhDTmdaQnlxYS1BaFJYRW4wOHNmOW1Jam50ZVRrZjVyTGRDZkF1UXQtWVBRUXZqOWhHT0JVd1FDOEg4MUpNOUM?oc=5",
-      "description": "Euro set for biggest yearly drop in more than a decade &nbsp;&nbsp; Financial Times"
-    },
-    {
-      "title": "COMMENTARY: Five charts that defined agricultural markets in 2026",
+      "title": "Dollar gains as inflation, growth data back Fed hike bets",
       "source": "Reuters",
-      "published": "2026-12-22T12:02:06+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNY0VrN3lQbzAwTS1pTVloZ1hZVml5OC1WN1A1VGt6cTRZUzRMZ3QtemI2Ny1NSEw5VmRXYnRKems3a3QwYkxmQU8yY2tqSTlmYjNBdjYzRzRiMThYSjN3UDRMeUYwTl9XMzcxZ2FvdlRxckxXRFQwbVE4TEl4SmFKRlQ5Y01HbzRQMTJqTjFyV3hHVGR5UDZMeXBHODRMWlVIZVYxN29UcFlTWVZvX3BFanhDTnNZUGxXVkRDejNuQzJTY3RhV09wdXRuTQ?oc=5",
-      "description": "COMMENTARY: Five charts that defined agricultural markets in 2026 &nbsp;&nbsp; Reuters"
-    },
-    {
-      "title": "What US chip export controls will mean for Nvidia and the world",
-      "source": "FT",
-      "published": "2026-12-22T08:14:55+00:00",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPd19rQTk1TnVLQlVYX0dFREFZb2M0Q1RxcGloYWsxR3hoYThjazFtWXBldXlTcUJ4RlF6RmhBVXB6TDJVU1dWYkNFMzFwY2RhWThEZXdoMDBWY1dDbzZ3TXYxbjQxQTBjbVpoc0VYUlhrQWZJMVFvSlI0TjBfZHo2OHBicS0?oc=5",
-      "description": "What US chip export controls will mean for Nvidia and the world &nbsp;&nbsp; Financial Times"
-    },
-    {
-      "title": "The sell-off in bank stocks",
-      "source": "FT",
-      "published": "2026-12-22T06:30:03+00:00",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOWHZWdHFzdzFsMHZyZnFhZXBRbk5mZDNDNGVScDJWRE14ancyUmwwcnkzQ1VLbHdFQmJMdXI3bU9jX29BUDlDdU9HalJHTFpiV0FqazBWNlhqVXlQVVFINWVzU01EQkljM1llTUFHZV9xX1FOaXM1TjdGbWZnbTR6NWswaDI?oc=5",
-      "description": "The sell-off in bank stocks &nbsp;&nbsp; Financial Times"
-    },
-    {
-      "title": "Indian stocks reverse all of year’s losses on ‘anti-AI trade’",
-      "source": "FT",
-      "published": "2026-12-22T04:50:35+00:00",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOVERYQ05YbEpYMExpV1U5RlRLX3RJbGJoRFNtV1lzSEpfYXB3bTE5ZVBxdzZTc1BPaVhZU1JsUkJHdXM0OGNlazBxY21RVWJWQUVSbXBYVmJ3NlBzbWV0SW9jMzczV2R3ZzFfa1BVaVhLN3FNRVNHVG1oUUxDbnN5ZWE0RWE?oc=5",
-      "description": "Indian stocks reverse all of year’s losses on ‘anti-AI trade’ &nbsp;&nbsp; Financial Times"
-    },
-    {
-      "title": "China is strengthening the plumbing for global use of the renminbi",
-      "source": "FT",
-      "published": "2026-12-22T00:01:57+00:00",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9TckN4OF83UnI4cF9SWXhEWnZ0RkNac3JRbU5lM0x3ckZGUkR1QXl4SFNXUDZtYmJwZ1BuT2p2WXNGYkZmVUxiVExKanNwYWxRWlR1UEVxY3ZEN1R6ZmJBcXRsSjF1cVp5UzhKTXBRVks?oc=5",
-      "description": "China is strengthening the plumbing for global use of the renminbi &nbsp;&nbsp; Financial Times"
+      "published": "2026-12-23T01:44:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWlZzZGxpOENaekJiaExsSTJXMDJHclFyYy10UHR5WDRpMTgtb2pobGcwTmFRSGU0aThZOV9EVlJlS3FNa0ZXd1prSnlRZDk2VzY4SWlXRVlydXI5Yi01WTNGN0JZS2ZLYjBzcEpkT3RLeGZrY291eEdObXVOT3llVllqZlpMeHc3WU5QZkhVQW1VdTFlOGg0d2xJVWtKbVQ1YzVQXzJsZjdUZkE?oc=5",
+      "description": "Dollar gains as inflation, growth data back Fed hike bets &nbsp;&nbsp; Reuters"
     }
   ]
 }

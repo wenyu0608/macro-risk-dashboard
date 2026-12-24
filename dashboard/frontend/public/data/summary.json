@@ -10,18 +10,18 @@
     },
     "vix": {
       "level": "ok",
-      "message": "Normal: 17.0"
+      "message": "Normal: 15.7"
     },
     "absorption_ratio": {
       "level": "danger",
-      "message": "AR=0.928\uff0c\u504f\u79bb\u5747\u503c 2.7 \u4e2a\u6807\u51c6\u5dee\uff0c\u5e02\u573a\u9ad8\u5ea6\u8026\u5408"
+      "message": "AR=0.928\uff0c\u504f\u79bb\u5747\u503c 2.6 \u4e2a\u6807\u51c6\u5dee\uff0c\u5e02\u573a\u9ad8\u5ea6\u8026\u5408"
     },
     "turbulence": {
       "level": "ok",
-      "message": "Normal: 9.7"
+      "message": "Normal: 2.0"
     }
   },
-  "last_updated": "2026-12-23T06:25:49.132534",
+  "last_updated": "2026-12-24T06:35:54.686489",
   "indicators_available": [
     "term_spread",
     "credit_spread",
@@ -35,19 +35,18 @@
     "momentum"
   ],
   "composite_score": {
-    "score": 23.1,
+    "score": 24.0,
     "label": "Moderate",
     "level": "moderate",
     "color": "#86efac",
     "action": "\u4fdd\u6301\u5173\u6ce8",
     "components": {
-      "term_spread": 53.0,
-      "credit_spread": 2.9,
-      "vix": 22.3,
-      "absorption_ratio": 33.9,
-      "turbulence": 14.7,
-      "breadth": 25.1
+      "term_spread": 52.2,
+      "vix": 17.1,
+      "absorption_ratio": 33.5,
+      "turbulence": 3.0,
+      "breadth": 14.0
     },
-    "date": "2026-12-21"
+    "date": "2026-12-23"
   }
 }
