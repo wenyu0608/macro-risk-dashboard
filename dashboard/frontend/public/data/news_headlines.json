@@ -1,12 +1,89 @@
 {
-  "fetched_at": "2026-12-29T07:35:12.126467+00:00",
+  "fetched_at": "2026-12-30T07:03:22.687256+00:00",
   "headlines": [
     {
-      "title": "Gold rises on bargain-hunting; Fed minutes in focus",
+      "title": "Gold ticks up from more than one-month low ahead of Fed minutes",
       "source": "Reuters",
-      "published": "2026-12-29T06:29:04+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOMzlOR0lBbU9PZ1ppODd2R3BRalNsU0VkRUtUNDNPYzNFSWhRREVuVlA4YklzZ3l5UEtDQzRCREcta0dmTUhoR21WMlBPSUpKSFo1UHJsTGlQNlJkRW5TRENJT2pKbWljSjltSzBTVnRZcXc5Q3B6Z0tabXdjQlJ6SnY0cVpncjNlQ1d5LVVuVkpleV8xOVhjaDFNTWZXVjBxT3A2cW8wSVU?oc=5",
-      "description": "Gold rises on bargain-hunting; Fed minutes in focus &nbsp;&nbsp; Reuters"
+      "published": "2026-12-30T06:11:32+00:00",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMkRPS2diRjlvVkpKdlBydDFvbkxaSDEta00xOFJqa2tMVHM0TC1vMFJHX3FsLTJ6RlF5RzZrLVNxNFlERGlRZVY5VWtraWFwSXlzS0RiRjVyenVXU1R0UmhTY1p6WGtTczdrTS1Ga0txQUNsUzNUZXBXUTdSWFhPYnNHM3BOZWRLM216RjJnVUJDbDZfSnZtRER5bllxanhodWllcg?oc=5",
+      "description": "Gold ticks up from more than one-month low ahead of Fed minutes &nbsp;&nbsp; Reuters"
+    },
+    {
+      "title": "Dollar near 22-month high before Fed minutes; yen firms in thin trade",
+      "source": "Reuters",
+      "published": "2026-12-30T05:39:11+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQnNxSmpVUXJyMmh2MHZlanRpM2VMSWVySlM2WTVwSnhzSjMyUGRtcUU5UUlaUE1vSThkbkQ1QnZaM0psallsWUowc3l4RnR5bGJyckpEMHBxVXM4Z2xtX3NJdS00ZXVvemZCOVZZVm1iRGVHdldyU0hTWnZFZF9SVjhCcnA3aEZkU0FpWmdrWDNrZm1BSVc0MU5HcDc5czJpUUE?oc=5",
+      "description": "Dollar near 22-month high before Fed minutes; yen firms in thin trade &nbsp;&nbsp; Reuters"
+    },
+    {
+      "title": "Bitcoin heads for worst year since FTX collapse over encryption fears",
+      "source": "FT",
+      "published": "2026-12-30T05:02:28+00:00",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNYWZZNmFZUDBmNVdLb2NfY0VDbmtYb2RZeGNYVmpDaEJzTjZyTGNaQzJ0NDNQbHZ0VUFrRldVM0g5TlFfUjhXam10RmRJYTZVR0NqV2tSekZXQTVPSkc3dmFQejF4Y1gyd3Fqdl9iZVNtOTVucTdZbWVIVHhlREdYbDA2emQ?oc=5",
+      "description": "Bitcoin heads for worst year since FTX collapse over encryption fears &nbsp;&nbsp; Financial Times"
+    },
+    {
+      "title": "Donald Trump is ravaging the Cuban economy — and making it more reliant on the US",
+      "source": "FT",
+      "published": "2026-12-30T05:01:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNODFhazFQbC0zQmNHQ3EwYTlWTDN2MzNrWTlLN0o1TjEtaWJXT3M3ZjBjMjdCY3RsSVE5UzVESmtLY2VXN0p0MERySV9rS1BaVmtCbl9kSlZiM1l5UzRVSllTZjhwM0Y2ZUZwUWpnLUFvMmlydnpFOWFuenF2T1R4N1UyZWg?oc=5",
+      "description": "Donald Trump is ravaging the Cuban economy — and making it more reliant on the US &nbsp;&nbsp; Financial Times"
+    },
+    {
+      "title": "Wild swings in metals markets leave traders bracing for turbulence ahead",
+      "source": "FT",
+      "published": "2026-12-30T05:01:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNN0dydG41RDVpZjB4Zm9GSjR6Vml6UENoOHRIYXJMeWNNTkxWSUxyYWZkaVJ3dTZ3VnYteHIyblZmZ0kyZDluNHUtZnpGclItdnlCYnZLYzRXNXpOazFjd2VYNGlocVNqc1NHeEdHaEp4WlpGaGlCRHpGNVdxUUQyb3hzTTU?oc=5",
+      "description": "Wild swings in metals markets leave traders bracing for turbulence ahead &nbsp;&nbsp; Financial Times"
+    },
+    {
+      "title": "Asia shares stumble, dollar steady ahead of Fed minutes",
+      "source": "Reuters",
+      "published": "2026-12-30T02:36:18+00:00",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOX2ZFRTRnSWEybC1qbFg4bnlIa25fTmFJQTNLa2dobUlSRjBZay1JOTNJYVpCM2dMNE1QME9QLUxtNnNITzhoV2JScVZOV0RuMURhTk5UUVZoZjJ2NWJ3Z3d4TWJ5QjRFQkZzcHdUMWtwQzdhaTFzUm1Xby1ENVJUcG52OA?oc=5",
+      "description": "Asia shares stumble, dollar steady ahead of Fed minutes &nbsp;&nbsp; Reuters"
+    },
+    {
+      "title": "Equities end lower as AI worries, rising yields stir caution",
+      "source": "Reuters",
+      "published": "2026-12-30T00:36:15+00:00",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVzVIY2VFOGlvR29YLS1CTVRMMjhWNEFZS0dmQmU2OWZidGZEcTB3TDVLdUdJZUZnYnpRSE5sX01QRlVZWmM2SGoxMXBEZDd4VGhyeVJZYTF1bER0TmpBNnpLSzhHUUxCbFhqU05HWFdBWkdQV2pBa0lfTzN6aUR2RFkxbnFycGpORFh2RkNZZEc0elZJeWd5X3VkQkhfTzBMQndmUl9lLWlmOWF2?oc=5",
+      "description": "Equities end lower as AI worries, rising yields stir caution &nbsp;&nbsp; Reuters"
+    },
+    {
+      "title": "Dollar reaches 22-month high as Fed minutes loom",
+      "source": "Reuters",
+      "published": "2026-12-29T19:31:43+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOLUpxcXQyY1N1MjQ4TURQYm1IUndMR1pUUF8yWHBMNmVvcU9ueXAxV1VnOElfYmtlRW5maUdabndsZUZ4ZGNWMUNtazZ3TS1hbWRzUGtSaW5sc0ZvbnBwMGVvSUJSME1ZNmpaTFZlM2RQMUNfUFhvcHZGX2lyNGZza3FJNlMzZUw4YW5sWFFSUHVKeGVEVTZXbzFZejVkSm1sbjBFYkZlMV9oNHlrZU0xNDBFZjVyQ3Uy?oc=5",
+      "description": "Dollar reaches 22-month high as Fed minutes loom &nbsp;&nbsp; Reuters"
+    },
+    {
+      "title": "Stocks little changed in US, Europe a day after Cuba strike",
+      "source": "Reuters",
+      "published": "2026-12-29T18:55:30+00:00",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVzdtTGxvbzF3R25xM0d0MUgwSGgwNVdhYkcxQU1tdjJvN3pMMFFzNk5NbEJQUHlYbFI0aGRFMUdCQVJtRGw4eWJqMWNfSW1yTW1ONVl6ZzNQTGZ4ekNhcDdOMWN4RDktRDBvOWZVb293Y21ZQmZtMC1LZGRpdGFWN3VEOA?oc=5",
+      "description": "Stocks little changed in US, Europe a day after Cuba strike &nbsp;&nbsp; Reuters"
+    },
+    {
+      "title": "‘Doomspending’ gives the US economy a bittersweet boost",
+      "source": "FT",
+      "published": "2026-12-29T17:28:31+00:00",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOV1g1cXBQWEVUYjlsWlotWmdWeUpWYzY4LW5DVi1VOU9ZNjM4OWtmVktaUW5CNnQ1bHVxYmVzMkpfMHpmMWJ0QXVqYUdrd2I0LXlKem8zZUdNR2tlWnQxQ0doeXBVNFRmTTFueUVIU3JfdVNkNGpWbHFGQnRQNlp4OW1WcWo?oc=5",
+      "description": "‘Doomspending’ gives the US economy a bittersweet boost &nbsp;&nbsp; Financial Times"
+    },
+    {
+      "title": "Tanker profits soar as freight rates hit records amid conflicts and droughts",
+      "source": "FT",
+      "published": "2026-12-29T11:43:53+00:00",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPX3BSMjRQOU5FQ1RaeVNqU2Z5bk5zVU1jVS1hY2pOckZ0LW1xRkV3QkFrRFJ2dUF0NTJWN0M3NndydERwc0JOMXhaZGdrUWlNd3M4MUI2MzJ2MG9DYVhnX2lURjlXNVViYXYwQlExMEx4bVNuQVhNWlFkbWxyLXh0N25PbGc?oc=5",
+      "description": "Tanker profits soar as freight rates hit records amid conflicts and droughts &nbsp;&nbsp; Financial Times"
+    },
+    {
+      "title": "Liberty Global to sell stake in Belgian unit ahead of Ziggo listing",
+      "source": "FT",
+      "published": "2026-12-29T11:08:44+00:00",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5UVlhHOGRydDU5MkFLd0pWaHFlYjRSWHhHM1JVS2lIT0o3VDhiVGIwbWNEdkc4SWhrZlZ1Z0FLN2VLZndzU2s4TGN1LWFXMF9xX3dCb0l0UGNSWklVUHU1RkxoMGxibE5xMFIwZlFlRGI?oc=5",
+      "description": "Liberty Global to sell stake in Belgian unit ahead of Ziggo listing &nbsp;&nbsp; Financial Times"
     },
     {
       "title": "10 ‘grey swans’ for markets in 2027",
@@ -14,13 +91,6 @@
       "published": "2026-12-29T05:01:55+00:00",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNNE8wU19LUnZZRnI1TDVfWUFtaGJhS2ZjQUp5WXZPR2wtYS1qdVo0ZXNTS2lUVzRXbGtPMU9UWExOTXpRT095RFlMWlUySmM1MXhpZXA0S25yX0ZRUTBXV3BZLTNYVmc0dFZIWEhUdkVUb19EaGR3M21XNVg4empSdkJOODc?oc=5",
       "description": "10 ‘grey swans’ for markets in 2027 &nbsp;&nbsp; Financial Times"
-    },
-    {
-      "title": "Tanker profits soar as freight rates hit records amid conflicts and droughts",
-      "source": "FT",
-      "published": "2026-12-29T05:00:55+00:00",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPX3BSMjRQOU5FQ1RaeVNqU2Z5bk5zVU1jVS1hY2pOckZ0LW1xRkV3QkFrRFJ2dUF0NTJWN0M3NndydERwc0JOMXhaZGdrUWlNd3M4MUI2MzJ2MG9DYVhnX2lURjlXNVViYXYwQlExMEx4bVNuQVhNWlFkbWxyLXh0N25PbGc?oc=5",
-      "description": "Tanker profits soar as freight rates hit records amid conflicts and droughts &nbsp;&nbsp; Financial Times"
     },
     {
       "title": "Wall Street ends lower as Cuba attack dampens risk appetite",
@@ -32,86 +102,16 @@
     {
       "title": "Chinese stock markets hit by ‘absolutely brutal’ tech sell-off in 2026",
       "source": "FT",
-      "published": "2026-12-29T01:00:01+00:00",
+      "published": "2026-12-29T01:03:45+00:00",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNNHVYYXNNSDdwRDFsRE1NUGlOZGFEdDg5aXpNeE5jNFlQU0ZxUElXRzE5NlE2R0dBTU5xbFhteUhMUUhQTzY1ZHQ2UzBuTUZpZ2xkMVIyYXROak13Q24wSjVrd2taTE1XXzViR3hraEpqX2JGVUlfXzlsekNlR2M1WVhhU0o?oc=5",
       "description": "Chinese stock markets hit by ‘absolutely brutal’ tech sell-off in 2026 &nbsp;&nbsp; Financial Times"
     },
     {
-      "title": "US stock bull market under pressure as 2027 kicks off",
+      "title": "Gold falls as dollar firms, traders eye Fed minutes",
       "source": "Reuters",
-      "published": "2026-12-28T22:43:11+00:00",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOSzROOUlubE9NVTNCRWVGUms0MldxNU9qNVl6amc2QTJkMUYyVHVYdkd6MlROUW0xOXZYS0RXLVo4NWdYOHZmcF9SdFhUWS0tdm9BN21jNkRtV1pmMF9WZHBaS2hyX2JRaW5xOTZWdXRZd0RYemMwS2ZScGxQZjFLUVNnUnBCSzh2WnBzaUdkN21OWXpPLWFBVDhZXzFVYXJTMzhWNE1R?oc=5",
-      "description": "US stock bull market under pressure as 2027 kicks off &nbsp;&nbsp; Reuters"
-    },
-    {
-      "title": "European stocks starts final week of year higher as energy, defensives gain",
-      "source": "Reuters",
-      "published": "2026-12-28T17:44:42+00:00",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNUU1oM2stLUhYYk1NRDd3MzNMdXNlNkN6RXZKeUlBcXhMbFlKcUJqOF8wbE1HY3BsOXFhZE5OWDVqanlqSXZEVlR3MVhvWFBtNHoxT3hrZHpRcGtkTWNXa3NWREtzbGIwano4X0lydHNiSHNnTjJkTDVDSzg4SGZqWEVzSWFYVDZncWFvZE9jaFFuZGh3VTNISzJlT0N5bXF6dzNIU1ZJWQ?oc=5",
-      "description": "European stocks starts final week of year higher as energy, defensives gain &nbsp;&nbsp; Reuters"
-    },
-    {
-      "title": "Oil stocks in US strategic petroleum reserve fall to lowest level on record",
-      "source": "Reuters",
-      "published": "2026-12-28T16:14:28+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOMjRVeUpXa2ZEbzI3TkVpWnlYcUd1RlR3OUxKSEE3NE9oSE5FbFVhWGlUOV82aGoyekphcWYxVzFBdU9tMk1jdEU4UENucDJGdEhJTXlmeGZha1M5WWdheDY4ZHZMalA2ODRLQVE5WkREQmtPS3ZHZzdmM0Z4MnRRc0g5QUFFV0t5VXl0bTM1cGpyZ1VTUmxVQ0h1RlVual8zWDk0NmR4RVJpejFBZTBNaVVnS0R1aUtITXc?oc=5",
-      "description": "Oil stocks in US strategic petroleum reserve fall to lowest level on record &nbsp;&nbsp; Reuters"
-    },
-    {
-      "title": "Liquidity is not everything in markets",
-      "source": "FT",
-      "published": "2026-12-28T05:01:44+00:00",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9nUDgyREtjRjBXQWhCUUJjOXZGbEJBNzh0ZkpVaUdqTHBnM2pkbFdIZWFDdUpSeFF4ZVFjb3pESVF5Q21IeHN4Nm91TG1kM3lUNGM0YWRELVJSOXJwZXFXdGdjUUkyQnRzallmMlhyb3I?oc=5",
-      "description": "Liquidity is not everything in markets &nbsp;&nbsp; Financial Times"
-    },
-    {
-      "title": "Slopes on the ropes: are Italy’s small ski resorts worth rescuing?",
-      "source": "FT",
-      "published": "2026-12-28T05:01:44+00:00",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOSklXTEdwcUJLNDFwdHdlRU9XN2pYX0d4bXZhWGlFVVl3aVFYN185UENXVTZwZVNjZklURDRUOWVvWTdZaC1WRm4zSW81UDVIS0FRM1I4NURSTG1zX0RpZFhRbVRYVDBOdldvTnJQUGVBU3ZJZ1A2UldZVWRQTU9GSHVwdXE?oc=5",
-      "description": "Slopes on the ropes: are Italy’s small ski resorts worth rescuing? &nbsp;&nbsp; Financial Times"
-    },
-    {
-      "title": "China puts brakes on infrastructure spending splurge",
-      "source": "FT",
-      "published": "2026-12-28T05:00:54+00:00",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNYkxyengyUVBkcmlNWGxNcUR4elVhR2Z0NWZWVm5Fd2xINy1TMVE0cVNRcXdzVmZzbXRaUXZuU1BIeGVEUFc0NDN0MTZfRWRIUmxKYTRJMDNMZ1F1VmlueFdWLWpaVXdySEVvajdodjFTVEF5MWdUdUJuQXFBZ0tfdkxWQmg?oc=5",
-      "description": "China puts brakes on infrastructure spending splurge &nbsp;&nbsp; Financial Times"
-    },
-    {
-      "title": "America the unexceptional",
-      "source": "FT",
-      "published": "2026-12-28T05:00:54+00:00",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQcThwQ3RLRjZwWHhQSzVDTzJfaV92OVlWbFEyN2YzSmVKWERwXzl6aTMxZUVlRVRScjNmbF8wN0hlRUZFTW85MnFNUFdobW10ckRjMmRzRTFOby04TnluaFVLVXI5UEJVSXRxVVVHaG1XNTYxTEg2ZXE4ajhZdFZKVVViRVI?oc=5",
-      "description": "America the unexceptional &nbsp;&nbsp; Financial Times"
-    },
-    {
-      "title": "Gold slides over 1% as strong dollar, Fed hike bets weigh",
-      "source": "Reuters",
-      "published": "2026-12-28T02:50:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOYkdWMmhTeWFpN0YyUVVyTVBZd1BZbUhSVGxRNUVaN0pHemVLQ1JjY1FpamZCTVVLd2FDZkxMYWpVeU43QVFGSlJJQXhZc0NVdHZiZGFUNi1Vck4yd3ZCVWFyQlVQRGJXa0pFQmt2YUI2X3ktQXFodnpydDZtcWhIMnZUV20wRzE0MF8zTHprMFFQMkJuY2hGQ2dodw?oc=5",
-      "description": "Gold slides over 1% as strong dollar, Fed hike bets weigh &nbsp;&nbsp; Reuters"
-    },
-    {
-      "title": "Gold’s volatile year wreaks havoc on India’s $100bn bullion loan market",
-      "source": "FT",
-      "published": "2026-12-28T02:39:35+00:00",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPVS1mMzliTXplZGY3T0VEUy1rMHBXbnB6OTVwM2JnaWQ0aHJNMWtRbUhqdDBNWEVNWmFuLUFYWVdheTlxRFdXUGNabmJ5eHNQWjZoUDh3ekxCazU1YUpRQ2dkMDdTSkZBazhmUXNxdkJRVFU4T3lpdU5BdFBNMFJFVEVtbXA?oc=5",
-      "description": "Gold’s volatile year wreaks havoc on India’s $100bn bullion loan market &nbsp;&nbsp; Financial Times"
-    },
-    {
-      "title": "Wall St Week Ahead Investors eye Fed minutes to close out volatile US stocks year",
-      "source": "Reuters",
-      "published": "2026-12-28T01:28:50+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQaEVOMlNKclRQcGxOSU1fTkhrQmRvc2FiQ2FiQ2c1TTNUUy1JcUR5QndOMHZhSFFjQ2JUNXFJMUhRQjdSVG50WjJySFVQcy1sUzZXRTU1NUJqQ0ZXazhSN0p1NXRTLV9VS2ZiLXBEMTdUbF90cTlXWEFfc0RXaXFBdGJIX2FqZ3BUcFc1emlKd0E1MEtVbnpaVTZpTEJqR1d1clZWaXBIUmZhNGJDS2N3QUJxMFg4SmNlWnBTSnpkOHY?oc=5",
-      "description": "Wall St Week Ahead Investors eye Fed minutes to close out volatile US stocks year &nbsp;&nbsp; Reuters"
-    },
-    {
-      "title": "World stocks under pressure, dollar gains after US strike on Cuba",
-      "source": "Reuters",
-      "published": "2026-12-28T01:04:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE82MzlvOHBXY25VaWdIY3lHWWdYUmpBRm84aXpVLVBCTEtidHdwdFBqZFNSU19WbGhyNG5yT3ZhVVVnUWpXR3dqWmc5cXJBQXNoOFdZTkkwS0VuX09iVFo0SnMzTGd0eW9SX1RiX3laXzVvX3Zya1NIc3M1MA?oc=5",
-      "description": "World stocks under pressure, dollar gains after US strike on Cuba &nbsp;&nbsp; Reuters"
+      "published": "2026-12-29T00:42:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOMzlOR0lBbU9PZ1ppODd2R3BRalNsU0VkRUtUNDNPYzNFSWhRREVuVlA4YklzZ3l5UEtDQzRCREcta0dmTUhoR21WMlBPSUpKSFo1UHJsTGlQNlJkRW5TRENJT2pKbWljSjltSzBTVnRZcXc5Q3B6Z0tabXdjQlJ6SnY0cVpncjNlQ1d5LVVuVkpleV8xOVhjaDFNTWZXVjBxT3A2cW8wSVU?oc=5",
+      "description": "Gold falls as dollar firms, traders eye Fed minutes &nbsp;&nbsp; Reuters"
     }
   ]
 }
