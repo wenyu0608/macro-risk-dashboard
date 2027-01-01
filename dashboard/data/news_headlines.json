@@ -1,26 +1,103 @@
 {
-  "fetched_at": "2026-12-31T07:07:00.635274+00:00",
+  "fetched_at": "2027-01-01T07:30:11.339471+00:00",
   "headlines": [
     {
-      "title": "Gold heads for worst year since 2013 as rate hikes dim its shine",
+      "title": "Major economies set to withstand AI jobs disruption in 2027, FT poll finds",
+      "source": "FT",
+      "published": "2027-01-01T05:00:19+00:00",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNVjV5U1NMME9NZmZUd0UtLWRLV3JCVHB0WFVhRGtpZWY4THhTSHJVaUd3QWZBMGhZU1NsdGVVZ29kSTczck5KczJWRklMMEdWMmhFdDhQUEV6LUZlNy01TEpZODRrVkg3MGhQY1p4bV9mZXlxVExqbjhGZXlIVEpJMEpYRnY?oc=5",
+      "description": "Major economies set to withstand AI jobs disruption in 2027, FT poll finds &nbsp;&nbsp; Financial Times"
+    },
+    {
+      "title": "US stocks stumble to end 2026, down for fourth straight day",
       "source": "Reuters",
-      "published": "2026-12-31T05:54:10+00:00",
+      "published": "2027-01-01T00:46:57+00:00",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRmtUc0VsQ25MdGJUTkFKSGVWWTVZUS1lVkFDWjVFMF95ekFhSV90cGJKZUtrcmZsSDlzLVF5V2h3ZHF1STRCeEU0WS1teU9WR0I2cTd1RUNnS2NkUUdWS09BazdMTjdxUnRhWWZiTVhNTnlIcjE0azBrdW1xNDRINDE4TzVwbUkzUjNWTGZXci1OdU1ERHBJdTNiUDE4ZVlMcEJNMUtqYXJEZ3A5UXYzRi1fd2tLdTg?oc=5",
+      "description": "US stocks stumble to end 2026, down for fourth straight day &nbsp;&nbsp; Reuters"
+    },
+    {
+      "title": "Oil and Treasury yields jump as Trump weighs new strikes on Iran",
+      "source": "FT",
+      "published": "2026-12-31T23:03:47+00:00",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPV0trMWVVMDNYblBMMklDU0dac3duNjR6RXY1QWhfZjNzdF9EbGVuNWY5cFRid09IajVuRUhPMjZSeW9lNkROeGUzeEVyYmRuY3IwQ1lsajRsVk9fZVl6TTMwRnlWRHhZME5iTmZwR05PT3ptWHhzQlA2R21NSk1sYmo2cXk?oc=5",
+      "description": "Oil and Treasury yields jump as Trump weighs new strikes on Iran &nbsp;&nbsp; Financial Times"
+    },
+    {
+      "title": "Wall St Week Ahead Jobs data could provide early 2027 jolt for US stocks",
+      "source": "Reuters",
+      "published": "2026-12-31T21:55:20+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMmpyeWYySHl6UF9hNk5WZ2NZRktPLUtuQTZ0R0wycmxMSFY1c25KNmctUkFwMnE3eFBVd1pLQ1czZURyaDFsQWNWendEY19ndHRGVmh0THBSaDBYMmhQTjEzalVRaDZCUUI3YU8xcmZ0QVV3dkdWQ2V1RUZiNEZ3RFhBZ05ZejJrTVY4U3VDMmpaT1Jnd0dWNnNGX3lMdGFneWZmdUdpcVRLSkdrMndXeGJkTQ?oc=5",
+      "description": "Wall St Week Ahead Jobs data could provide early 2027 jolt for US stocks &nbsp;&nbsp; Reuters"
+    },
+    {
+      "title": "US stocks post slim gains in worst year since 2022",
+      "source": "FT",
+      "published": "2026-12-31T21:03:17+00:00",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOTkRGdEhDR0RKdkZ1TnVZTDVVZ2xKUTVkbUtMTEtfUGh0eTgwSTJuekNTR1FrMUlJZ3N3N2tPRFlPemdqcklFbEx5cTNQbWYwMjZCN2ZVYWpHVWJVMWVKS3Y5Qy1Pa09DUWNheHlYVFdzNTdRYWFiLXRpcXdCN0NubzRRRGc?oc=5",
+      "description": "US stocks post slim gains in worst year since 2022 &nbsp;&nbsp; Financial Times"
+    },
+    {
+      "title": "Copper surges after Trump imposes new tariff",
+      "source": "FT",
+      "published": "2026-12-31T20:31:21+00:00",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPb1M1OUVWb2VEVXRRVGJzUnVsaWpaeUV5eVVwVFNKaWZPZ0JIenVLeHg4ZUdQOFUxOUU1LW11R3QtZTBpNm5IX2UtRldOZ3RIY2I0YXNGUDBTZmQ0M2x0LVBXcHFQa3FOaUpMV3B4X1BJMjI0al8wWEtwc3Q5REttbXZfb2k?oc=5",
+      "description": "Copper surges after Trump imposes new tariff &nbsp;&nbsp; Financial Times"
+    },
+    {
+      "title": "Fed injects $20.5 billion in repo facility ahead of year-end",
+      "source": "Reuters",
+      "published": "2026-12-31T20:06:49+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPVjBjLVhrX25acHhxdU0wRlNNNzIzNXh0elhtemFzZjVLQUIwaUw2NDVBZGo2YmVpQ1NINW13OWE0SnVfc1BKNzJWUWJkSmlSc1o2cnc2UVp5bk82Yk1nOTlMRlNIY3R3Y1NMNG1MQ0QyT01lN2RVTnNCZEFMYlVFdGpzVXAya1BFbWdtTTI4dTY5REVRRExJcnRQTWR2WnpZYTRN?oc=5",
+      "description": "Fed injects $20.5 billion in repo facility ahead of year-end &nbsp;&nbsp; Reuters"
+    },
+    {
+      "title": "Traders expect three Fed rate hikes by June as inflation risks rise",
+      "source": "Reuters",
+      "published": "2026-12-31T19:20:48+00:00",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTFRvOTJDZmJIemJfN0M3OHNkaWNsZmExUklvWUxuRGN2RmNnNmpTVzVjQUVORE54UnNkN0tsZHRoejhkYjdGWnJjT2ZvRFlJZDJ3Z1Y1S1lNS3F1OElTX3Qzc0pmcmttMmF5NHhkand4MHFlR1UxOWwwcXdtbzRqV0ljMVctYlRES2Q2ZEttMnVpdmVWTXBqd2JwalFtN2RuY1JnbXd4cUhZWGpYVFE?oc=5",
+      "description": "Traders expect three Fed rate hikes by June as inflation risks rise &nbsp;&nbsp; Reuters"
+    },
+    {
+      "title": "Precious metals market report will not be published on Friday, Jan 1",
+      "source": "Reuters",
+      "published": "2026-12-31T19:03:45+00:00",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNaEI0Tk9iTHJVeGZyYlF6UUVmMkMyTWV0cWxDM1BGOHNiajQ2ZDVCbkdCenBya3dJME54Wkx1T2VkQzQzSk43UEJGbEY5XzFaLXlNWEwxNHloOC0tNDFrTDRrY1pZMkF0T1FEb19tSk13S201TTh1T1VlcmdUYzloYnNqUGxwMGZvOWtzVmdzLVFmUy1SWlBuT3FWOWJxLUFhaEJDcFpFSHJFTzNsVnc?oc=5",
-      "description": "Gold heads for worst year since 2013 as rate hikes dim its shine &nbsp;&nbsp; Reuters"
+      "description": "Precious metals market report will not be published on Friday, Jan 1 &nbsp;&nbsp; Reuters"
     },
     {
-      "title": "Stocks drift, dollar stands tall as AI worries loom over 2027",
+      "title": "My top 10 investing ‘duhs’ of 2026",
+      "source": "FT",
+      "published": "2026-12-31T13:00:07+00:00",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB5V29DUl8wbTZ0WWZLN2JPRVFlS3pud2NMNUYzZVBMbVNTQ1RpaFRjQUJLTEUwVHBXZnBHSFlCZ2gzejViTDhKWkdFQ01heFNsOGxocXdGR2Q4el9KVFJGcHhLNS1Bal9MYTZibS1tODk?oc=5",
+      "description": "My top 10 investing ‘duhs’ of 2026 &nbsp;&nbsp; Financial Times"
+    },
+    {
+      "title": "Predictions for the world in 2027",
+      "source": "FT",
+      "published": "2026-12-31T05:02:09+00:00",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBmNnlJQmVyQlFLZHVaTjNtUk41dVZ4UVIzNHFsd0VoSEh3R21obkpaNGdOM0lhaEN4NXRnZTZZa05UeW9zd0dIREMybTFYVFhnVmdiUURXLThKSkFxOE5hRDJZYTUtdnExRS1EXzN1dFo?oc=5",
+      "description": "Predictions for the world in 2027 &nbsp;&nbsp; Financial Times"
+    },
+    {
+      "title": "UK betting exchanges mimic US prediction markets to revive demand",
+      "source": "FT",
+      "published": "2026-12-31T05:01:13+00:00",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOVDBnVXdrWGM0dlR5WnVZU0k5dFJyUkx1ZnYyVTNvRklHWmFHQUc3VXR3VmtaR2ZnYjJVTEJiVi1pNDE4VlRkOURfRHVKSi1zMlN5aUpLV21DWnB1aHg2NjFobFpTZGhibDFpN1FqQ0pRQlJ0RXVWc3pIOGVXSXVIVnhPWmw?oc=5",
+      "description": "UK betting exchanges mimic US prediction markets to revive demand &nbsp;&nbsp; Financial Times"
+    },
+    {
+      "title": "Oil and copper jump as Trump imposes tariffs, US stocks pull back",
       "source": "Reuters",
-      "published": "2026-12-31T05:11:01+00:00",
+      "published": "2026-12-31T03:10:00+00:00",
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNWlWNlRCQmtCM2ZVcUh1UXFremZKQUFPVk5DUHBBOTVWVnp6QkR3TEpsdmFmc1JNR3N1UEZWV0hPcnRYQlhKVTYyTUI1ZXNFVEVETXdrZnhXcEpONWJtUVJrSnlnZ3FsaVB1eVR4YVJrUmNPSEhVU3BValJTOVB4ZlQ4bw?oc=5",
-      "description": "Stocks drift, dollar stands tall as AI worries loom over 2027 &nbsp;&nbsp; Reuters"
+      "description": "Oil and copper jump as Trump imposes tariffs, US stocks pull back &nbsp;&nbsp; Reuters"
     },
     {
-      "title": "Stocks drop as AI uncertainty mounts",
+      "title": "Indian rupee falls for ninth year as oil, outflows test RBI defences",
       "source": "Reuters",
-      "published": "2026-12-31T00:03:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTWZ0LUpLNE11bGl0Qm1kLUktMUhORGNkUERseUJkdTJHc0ZmZERaOHQzMThScE9ZeFZRbXdEWnQtU0l0a2N1NnlkU0w4aENmX0ZVN0FsZjNIaDJNNFlYTzAwUDlZUTYtY1puSHdZWWVUOE9Ic19Qb0VGZnByVTl1WEhmNHEzUTNWRF9QWklkU3VwRVVLenVuaVJ2M0hlS09fVjI5SGZGQXIzLVNrYTlURQ?oc=5",
-      "description": "Stocks drop as AI uncertainty mounts &nbsp;&nbsp; Reuters"
+      "published": "2026-12-31T02:48:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTWNsTFhoeVpwdmp0NGNITjRzM2thOE9aUWtsTDdYREJsaW1yQm13NzlNX2JqTmVHMHkxVnB5RFdVV2cwQWUxNzVMTUFpMXlKa3JuSUVkWUVVUVo3cWFEcXhXaThpcWhUM04wdS1sZU5pVWVldk85MnNsLUdGUEMtb2xWMXlsNkZyQ01QUTlxc2ExRnl5UWRxUFZhdWRRR0FUaGZMN2RmZw?oc=5",
+      "description": "Indian rupee falls for ninth year as oil, outflows test RBI defences &nbsp;&nbsp; Reuters"
     },
     {
       "title": "Fed December meeting minutes show strong lean to more rate hikes, heightened inflation concern",
@@ -35,90 +112,6 @@
       "published": "2026-12-30T20:50:05+00:00",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPWHhkUUJMeWFHMmRDbnNoS0dOdnFsRjBsXzNYV0k5U25QSFRqWmFBYXNrZTZIa0VKcDB2bkUxci14d0dKODQ5NnNaVk9QanBoQUFjOXRvaUw2eWRMVXNuUEhoajREZVpub1lKTmJwS1RtbkZuRkdNVk52ZW1zVTJ5Y2FWWi0?oc=5",
       "description": "US stocks slip after Fed minutes hint at further interest rate rises &nbsp;&nbsp; Financial Times"
-    },
-    {
-      "title": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
-      "source": "Fed FOMC",
-      "published": "2026-12-30T19:00:00+00:00",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
-      "description": "Minutes of the Federal Open Market Committee, December 8-9, 2026"
-    },
-    {
-      "title": "Markets in 2026: Bombs, bonds and bots",
-      "source": "Reuters",
-      "published": "2026-12-30T18:55:46+00:00",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE54Z0pIOVdzYjJmaVJvVWxDUmdvSjRBbDhkR0MzQ0Z0dnJnNlE5MW9NajhHYUNPOTJXaTl0YjhyU3NnbmNjd3JxRmkxTXJGRURVWXRYRUFrdEc2Y2pHa0x6aWFxdkJVem5XUHFkYkhLVV9CcjVNNVBmdEtEWQ?oc=5",
-      "description": "Markets in 2026: Bombs, bonds and bots &nbsp;&nbsp; Reuters"
-    },
-    {
-      "title": "Oil shocks, AI jitters and a crypto crash — 2026 in charts",
-      "source": "FT",
-      "published": "2026-12-30T15:27:47+00:00",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQRFpsTGU1Tm1GVUFwMFU1OGhRV2UxQWxpVDBydWlPWGRXdDllRm5hV0d5R3JrdjB1V3NQSG1paG9tWGEtN2QxUEVnbXVpT24zMFM1a2U5dWQ2dER1MU5JWGFNT0R6dWJ5MWw5VGJDNVZ4elYybzJYZVg1WENrdFZFeGRXSkg?oc=5",
-      "description": "Oil shocks, AI jitters and a crypto crash — 2026 in charts &nbsp;&nbsp; Financial Times"
-    },
-    {
-      "title": "How to thrive in volatile markets",
-      "source": "FT",
-      "published": "2026-12-30T11:00:03+00:00",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPMTIwbHFFRXI3dGthNE9JRDhUUTVPMmFRbEZwaVJXNGN5Q1VPVWRyb1NfTnlXOUN4QVN5TU9KNU14cEtaUVBqcjVEU3Q4bFJBZjR6WURGUDBwNGZmd1RZazFEeVpISzM1bmpqYTR5ekJTelVqTkFtZzhreDQ3bDhwOWJFODI?oc=5",
-      "description": "How to thrive in volatile markets &nbsp;&nbsp; Financial Times"
-    },
-    {
-      "title": "Bitcoin heads for worst year since FTX collapse over encryption fears",
-      "source": "FT",
-      "published": "2026-12-30T05:02:28+00:00",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNYWZZNmFZUDBmNVdLb2NfY0VDbmtYb2RZeGNYVmpDaEJzTjZyTGNaQzJ0NDNQbHZ0VUFrRldVM0g5TlFfUjhXam10RmRJYTZVR0NqV2tSekZXQTVPSkc3dmFQejF4Y1gyd3Fqdl9iZVNtOTVucTdZbWVIVHhlREdYbDA2emQ?oc=5",
-      "description": "Bitcoin heads for worst year since FTX collapse over encryption fears &nbsp;&nbsp; Financial Times"
-    },
-    {
-      "title": "Donald Trump is ravaging the Cuban economy — and making it more reliant on the US",
-      "source": "FT",
-      "published": "2026-12-30T05:01:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNODFhazFQbC0zQmNHQ3EwYTlWTDN2MzNrWTlLN0o1TjEtaWJXT3M3ZjBjMjdCY3RsSVE5UzVESmtLY2VXN0p0MERySV9rS1BaVmtCbl9kSlZiM1l5UzRVSllTZjhwM0Y2ZUZwUWpnLUFvMmlydnpFOWFuenF2T1R4N1UyZWg?oc=5",
-      "description": "Donald Trump is ravaging the Cuban economy — and making it more reliant on the US &nbsp;&nbsp; Financial Times"
-    },
-    {
-      "title": "Wild swings in metals markets leave traders bracing for turbulence ahead",
-      "source": "FT",
-      "published": "2026-12-30T05:01:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNN0dydG41RDVpZjB4Zm9GSjR6Vml6UENoOHRIYXJMeWNNTkxWSUxyYWZkaVJ3dTZ3VnYteHIyblZmZ0kyZDluNHUtZnpGclItdnlCYnZLYzRXNXpOazFjd2VYNGlocVNqc1NHeEdHaEp4WlpGaGlCRHpGNVdxUUQyb3hzTTU?oc=5",
-      "description": "Wild swings in metals markets leave traders bracing for turbulence ahead &nbsp;&nbsp; Financial Times"
-    },
-    {
-      "title": "Five tech giants on track to spend $1.2tn next year as AI dominates Wall Street",
-      "source": "FT",
-      "published": "2026-12-30T05:01:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNSlgzRlRjVkRuSU9fTHkwa0xZVkNGTjdNdmJDZ25PNVJ1bDdvaW5qbC1oV3RFd3RXXzdHVW9zZ2JJRzhfNUtzWnVWR05PQlAxemQwRTJxdDFOeDRDX3NPV1h5WGlEX2RnUTRpa3VQazd6U3FJbEJoeGpyMzdiWHpoMHJHLUU?oc=5",
-      "description": "Five tech giants on track to spend $1.2tn next year as AI dominates Wall Street &nbsp;&nbsp; Financial Times"
-    },
-    {
-      "title": "Revisiting our estimates for the Fed’s neutral rate",
-      "source": "FT",
-      "published": "2026-12-30T04:33:50+00:00",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9TelR4eTExMjZaRE5QejlLUlRxRzFpcVpTLTBpY2UwcjV5ckJHLWZYVG5fdXJFT0pTay1rSVo4anBEaFczdW44cFlTYnRZZWc0V2dxa3JUcTl1Z3hFWWF5TXhVVVROdlNyT01WRFNrQm4?oc=5",
-      "description": "Revisiting our estimates for the Fed’s neutral rate &nbsp;&nbsp; Financial Times"
-    },
-    {
-      "title": "Dollar holds gains after Fed meeting minutes",
-      "source": "Reuters",
-      "published": "2026-12-30T02:03:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQnNxSmpVUXJyMmh2MHZlanRpM2VMSWVySlM2WTVwSnhzSjMyUGRtcUU5UUlaUE1vSThkbkQ1QnZaM0psallsWUowc3l4RnR5bGJyckpEMHBxVXM4Z2xtX3NJdS00ZXVvemZCOVZZVm1iRGVHdldyU0hTWnZFZF9SVjhCcnA3aEZkU0FpWmdrWDNrZm1BSVc0MU5HcDc5czJpUUE?oc=5",
-      "description": "Dollar holds gains after Fed meeting minutes &nbsp;&nbsp; Reuters"
-    },
-    {
-      "title": "World shares stay down after hawkish Fed minutes, oil drops",
-      "source": "Reuters",
-      "published": "2026-12-30T01:30:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOX2ZFRTRnSWEybC1qbFg4bnlIa25fTmFJQTNLa2dobUlSRjBZay1JOTNJYVpCM2dMNE1QME9QLUxtNnNITzhoV2JScVZOV0RuMURhTk5UUVZoZjJ2NWJ3Z3d4TWJ5QjRFQkZzcHdUMWtwQzdhaTFzUm1Xby1ENVJUcG52OA?oc=5",
-      "description": "World shares stay down after hawkish Fed minutes, oil drops &nbsp;&nbsp; Reuters"
-    },
-    {
-      "title": "Gold wallows at five-week low on Fed's hawkish tilt, dollar strength",
-      "source": "Reuters",
-      "published": "2026-12-30T00:23:00+00:00",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMkRPS2diRjlvVkpKdlBydDFvbkxaSDEta00xOFJqa2tMVHM0TC1vMFJHX3FsLTJ6RlF5RzZrLVNxNFlERGlRZVY5VWtraWFwSXlzS0RiRjVyenVXU1R0UmhTY1p6WGtTczdrTS1Ga0txQUNsUzNUZXBXUTdSWFhPYnNHM3BOZWRLM216RjJnVUJDbDZfSnZtRER5bllxanhodWllcg?oc=5",
-      "description": "Gold wallows at five-week low on Fed's hawkish tilt, dollar strength &nbsp;&nbsp; Reuters"
     }
   ]
 }
